@@ -1,0 +1,55 @@
+{
+  "mode": "shared",
+  "games": [
+    "leduc",
+    "liars_dice"
+  ],
+  "models": {
+    "gemini": {
+      "provider": "gemini",
+      "model": "gemini-4-carbon",
+      "max_output_tokens": 32768,
+      "transport_retries": 0,
+      "options": {},
+      "timeout_s": 300,
+      "pricing": {
+        "input_per_million": 4,
+        "output_per_million": 20,
+        "cached_input_per_million": 0.2,
+        "as_of": "2026-12-03",
+        "source": "https://aistudio.google.com/docs/pricing#gemini-4-carbon"
+      }
+    }
+  },
+  "opponents": {
+    "low_bluff": {
+      "kind": "style",
+      "bluff": 0.1,
+      "support_target": 0.85
+    },
+    "high_bluff": {
+      "kind": "style",
+      "bluff": 0.6,
+      "support_target": 0.35
+    }
+  },
+  "conditions": [
+    "history"
+  ],
+  "seed": 42,
+  "sequences": 3,
+  "games_per_sequence": 20,
+  "diagnostics": false,
+  "memory_games": null,
+  "curve_window": 5,
+  "bootstrap_samples": 1000,
+  "max_api_calls": 10000,
+  "history_lengths": [
+    5
+  ],
+  "probe_games": 5,
+  "collector": "random",
+  "history_bank": "gamebench/artifacts/shared_history_5.json",
+  "max_total_tokens": 10000000,
+  "recovery_tolerance": 0.1
+}

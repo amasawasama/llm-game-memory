@@ -1,0 +1,20 @@
+{
+  "mode": "switch",
+  "games": ["leduc", "liars_dice"],
+  "models": {"adaptive_program": {"provider": "local", "model": "adaptive"}},
+  "opponents": {"cautious": "cautious", "aggressive": "aggressive"},
+  "conditions": ["none", "history", "reset_at_switch"],
+  "schedules": {
+    "A_to_A": {"before": "cautious", "after": "cautious", "at": 15},
+    "A_to_B": {"before": "cautious", "after": "aggressive", "at": 15},
+    "B_to_A": {"before": "aggressive", "after": "cautious", "at": 15},
+    "B_to_B": {"before": "aggressive", "after": "aggressive", "at": 15}
+  },
+  "sequences": 3,
+  "games_per_sequence": 30,
+  "curve_window": 5,
+  "recovery_tolerance": 0.1,
+  "diagnostics": false,
+  "seed": 42,
+  "bootstrap_samples": 500
+}

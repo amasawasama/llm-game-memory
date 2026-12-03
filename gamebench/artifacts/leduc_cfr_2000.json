@@ -1,0 +1,1264 @@
+{
+  "schema": "leduc-cfr-v1",
+  "rules_sha256": "7bc511649ef4d1a917914711c1ae582048fcfdf864c5e3cf4a91924631486b4a",
+  "iterations": 2000,
+  "algorithm": "simultaneous CFR+, linearly weighted average policy",
+  "quality": {
+    "best_response_returns": [
+      -0.08136807131727776,
+      0.08982119282191141
+    ],
+    "nash_conv": 0.008453121504633648,
+    "exploitability": 0.004226560752316824
+  },
+  "policy": {
+    "[1,\"J\",\"Q\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":1},{\"public_card\":\"Q\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":0}]]": {
+      "fold": 0.9999467809323532,
+      "call": 5.3219067646716875e-05
+    },
+    "[0,\"J\",\"Q\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":1},{\"public_card\":\"Q\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1}]]": {
+      "fold": 0.998786574914464,
+      "call": 1.8633162684466514e-06,
+      "raise": 0.0012115617692676748
+    },
+    "[1,\"J\",\"Q\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":1},{\"public_card\":\"Q\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0}]]": {
+      "check": 0.9293022361500717,
+      "bet": 0.07069776384992829
+    },
+    "[0,\"J\",\"Q\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":1},{\"public_card\":\"Q\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":1}]]": {
+      "fold": 0.9999631644862279,
+      "call": 3.683551377214879e-05
+    },
+    "[1,\"J\",\"Q\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":1},{\"public_card\":\"Q\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0}]]": {
+      "fold": 0.9664432642516171,
+      "call": 1.9483978393516387e-06,
+      "raise": 0.03355478735054352
+    },
+    "[0,\"J\",\"Q\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":1},{\"public_card\":\"Q\"}]]": {
+      "check": 0.824249618642855,
+      "bet": 0.17575038135714507
+    },
+    "[1,\"J\",\"Q\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"Q\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":0}]]": {
+      "fold": 0.9917273997588467,
+      "call": 0.008272600241153207
+    },
+    "[0,\"J\",\"Q\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"Q\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1}]]": {
+      "fold": 0.7978777818793227,
+      "call": 4.096128153211204e-05,
+      "raise": 0.20208125683914527
+    },
+    "[1,\"J\",\"Q\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"Q\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0}]]": {
+      "check": 0.5540021626490489,
+      "bet": 0.44599783735095105
+    },
+    "[0,\"J\",\"Q\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"Q\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":1}]]": {
+      "fold": 0.9999993718040958,
+      "call": 6.281959041407056e-07
+    },
+    "[1,\"J\",\"Q\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"Q\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0}]]": {
+      "fold": 0.9091561915488406,
+      "call": 2.2186769771091396e-06,
+      "raise": 0.09084158977418215
+    },
+    "[0,\"J\",\"Q\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"Q\"}]]": {
+      "check": 0.017874162759281564,
+      "bet": 0.9821258372407183
+    },
+    "[1,\"J\",\"Q\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"Q\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":0}]]": {
+      "fold": 0.9978467447332457,
+      "call": 0.002153255266754356
+    },
+    "[0,\"J\",\"Q\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"Q\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1}]]": {
+      "fold": 0.8652994100933757,
+      "call": 8.626497167648507e-07,
+      "raise": 0.13469972725690751
+    },
+    "[1,\"J\",\"Q\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"Q\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0}]]": {
+      "check": 0.9245278863688337,
+      "bet": 0.07547211363116638
+    },
+    "[0,\"J\",\"Q\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"Q\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":1}]]": {
+      "fold": 0.9999582685144927,
+      "call": 4.173148550731667e-05
+    },
+    "[1,\"J\",\"Q\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"Q\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0}]]": {
+      "fold": 0.7729451238118832,
+      "call": 8.543431960055184e-05,
+      "raise": 0.22696944186851636
+    },
+    "[0,\"J\",\"Q\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"Q\"}]]": {
+      "check": 0.969925375053115,
+      "bet": 0.030074624946884943
+    },
+    "[1,\"J\",null,[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":0}]]": {
+      "fold": 2.5618182092002146e-05,
+      "call": 0.999974381817908
+    },
+    "[0,\"J\",null,[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1}]]": {
+      "fold": 0.945147658909838,
+      "call": 0.03677454508644996,
+      "raise": 0.018077796003712045
+    },
+    "[1,\"J\",null,[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0}]]": {
+      "check": 0.711297610326267,
+      "bet": 0.2887023896737331
+    },
+    "[1,\"J\",\"Q\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"Q\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":0}]]": {
+      "fold": 0.9999996654025577,
+      "call": 3.3459744229516703e-07
+    },
+    "[0,\"J\",\"Q\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"Q\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1}]]": {
+      "fold": 0.9980290354037038,
+      "call": 3.653377140854567e-05,
+      "raise": 0.0019344308248877165
+    },
+    "[1,\"J\",\"Q\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"Q\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0}]]": {
+      "check": 0.045010622849787865,
+      "bet": 0.954989377150212
+    },
+    "[0,\"J\",\"Q\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"Q\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":1}]]": {
+      "fold": 0.9999992296721244,
+      "call": 7.703278756132467e-07
+    },
+    "[1,\"J\",\"Q\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"Q\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0}]]": {
+      "fold": 0.9960122294977908,
+      "call": 5.0954649635476515e-06,
+      "raise": 0.003982675037245593
+    },
+    "[0,\"J\",\"Q\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"Q\"}]]": {
+      "check": 0.013862051856262875,
+      "bet": 0.9861379481437372
+    },
+    "[1,\"J\",\"Q\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"Q\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":0}]]": {
+      "fold": 0.9951773165514275,
+      "call": 0.004822683448572405
+    },
+    "[0,\"J\",\"Q\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"Q\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1}]]": {
+      "fold": 0.9803250245775254,
+      "call": 3.2043887336195535e-07,
+      "raise": 0.019674654983601266
+    },
+    "[1,\"J\",\"Q\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"Q\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0}]]": {
+      "check": 0.9483080632818561,
+      "bet": 0.05169193671814383
+    },
+    "[0,\"J\",\"Q\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"Q\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":1}]]": {
+      "fold": 0.9999949526652737,
+      "call": 5.047334726310438e-06
+    },
+    "[1,\"J\",\"Q\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"Q\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0}]]": {
+      "fold": 0.569056009079531,
+      "call": 1.6956805623235824e-06,
+      "raise": 0.4309422952399066
+    },
+    "[0,\"J\",\"Q\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"Q\"}]]": {
+      "check": 0.8700482878363378,
+      "bet": 0.1299517121636623
+    },
+    "[0,\"J\",null,[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":1}]]": {
+      "fold": 2.8850483795656704e-05,
+      "call": 0.9999711495162044
+    },
+    "[1,\"J\",null,[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0}]]": {
+      "fold": 0.8129559688963255,
+      "call": 0.1303318343479384,
+      "raise": 0.05671219675573614
+    },
+    "[0,\"J\",null,[]]": {
+      "check": 0.9177663363806182,
+      "bet": 0.08223366361938167
+    },
+    "[1,\"J\",\"K\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":1},{\"public_card\":\"K\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":0}]]": {
+      "fold": 0.9971189302355087,
+      "call": 0.002881069764491401
+    },
+    "[0,\"J\",\"K\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":1},{\"public_card\":\"K\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1}]]": {
+      "fold": 0.99983711790415,
+      "call": 2.797308907814296e-06,
+      "raise": 0.00016008478694215788
+    },
+    "[1,\"J\",\"K\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":1},{\"public_card\":\"K\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0}]]": {
+      "check": 0.9946749065380216,
+      "bet": 0.005325093461978478
+    },
+    "[0,\"J\",\"K\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":1},{\"public_card\":\"K\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":1}]]": {
+      "fold": 0.9749260059116087,
+      "call": 0.025073994088391387
+    },
+    "[1,\"J\",\"K\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":1},{\"public_card\":\"K\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0}]]": {
+      "fold": 0.9996137387927619,
+      "call": 2.2102515471091521e-07,
+      "raise": 0.0003860401820833721
+    },
+    "[0,\"J\",\"K\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":1},{\"public_card\":\"K\"}]]": {
+      "check": 0.9241234557530675,
+      "bet": 0.07587654424693248
+    },
+    "[1,\"J\",\"K\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"K\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":0}]]": {
+      "fold": 0.9991258400891238,
+      "call": 0.0008741599108761263
+    },
+    "[0,\"J\",\"K\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"K\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1}]]": {
+      "fold": 0.9636379962877978,
+      "call": 4.28248307450254e-07,
+      "raise": 0.03636157546389477
+    },
+    "[1,\"J\",\"K\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"K\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0}]]": {
+      "check": 0.45438324211199194,
+      "bet": 0.545616757888008
+    },
+    "[0,\"J\",\"K\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"K\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":1}]]": {
+      "fold": 0.999984399827884,
+      "call": 1.560017211603659e-05
+    },
+    "[1,\"J\",\"K\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"K\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0}]]": {
+      "fold": 0.9386205048431469,
+      "call": 0.0004885100239615352,
+      "raise": 0.06089098513289158
+    },
+    "[0,\"J\",\"K\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"K\"}]]": {
+      "check": 0.9604512422224397,
+      "bet": 0.03954875777756027
+    },
+    "[1,\"J\",\"K\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"K\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":0}]]": {
+      "fold": 0.9999596284983507,
+      "call": 4.037150164924486e-05
+    },
+    "[0,\"J\",\"K\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"K\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1}]]": {
+      "fold": 0.961095606656695,
+      "call": 0.012809909815235854,
+      "raise": 0.02609448352806909
+    },
+    "[1,\"J\",\"K\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"K\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0}]]": {
+      "check": 0.5811766625904213,
+      "bet": 0.41882333740957867
+    },
+    "[0,\"J\",\"K\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"K\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":1}]]": {
+      "fold": 0.9999987448592428,
+      "call": 1.2551407572328642e-06
+    },
+    "[1,\"J\",\"K\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"K\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0}]]": {
+      "fold": 0.8585900170463564,
+      "call": 3.362917591238248e-05,
+      "raise": 0.1413763537777311
+    },
+    "[0,\"J\",\"K\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"K\"}]]": {
+      "check": 6.531707577499481e-05,
+      "bet": 0.9999346829242249
+    },
+    "[1,\"J\",\"K\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"K\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":0}]]": {
+      "fold": 0.999503813225364,
+      "call": 0.0004961867746359822
+    },
+    "[0,\"J\",\"K\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"K\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1}]]": {
+      "fold": 0.011442592110415066,
+      "call": 7.729663147620726e-05,
+      "raise": 0.9884801112581086
+    },
+    "[1,\"J\",\"K\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"K\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0}]]": {
+      "check": 0.6435167201645126,
+      "bet": 0.3564832798354874
+    },
+    "[0,\"J\",\"K\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"K\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":1}]]": {
+      "fold": 0.999999222220823,
+      "call": 7.777791769318305e-07
+    },
+    "[1,\"J\",\"K\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"K\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0}]]": {
+      "fold": 0.6768469375825709,
+      "call": 1.494313088353595e-06,
+      "raise": 0.32315156810434087
+    },
+    "[0,\"J\",\"K\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"K\"}]]": {
+      "check": 0.0233094775668537,
+      "bet": 0.9766905224331464
+    },
+    "[1,\"J\",\"K\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"K\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":0}]]": {
+      "fold": 0.9999992656255092,
+      "call": 7.343744907842982e-07
+    },
+    "[0,\"J\",\"K\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"K\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1}]]": {
+      "fold": 0.4489381890094748,
+      "call": 4.890573839533832e-07,
+      "raise": 0.5510613219331412
+    },
+    "[1,\"J\",\"K\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"K\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0}]]": {
+      "check": 5.1547960089404604e-05,
+      "bet": 0.9999484520399106
+    },
+    "[0,\"J\",\"K\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"K\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":1}]]": {
+      "fold": 0.9999992123196157,
+      "call": 7.876803842403565e-07
+    },
+    "[1,\"J\",\"K\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"K\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0}]]": {
+      "fold": 0.7326663672943701,
+      "call": 2.288561349801403e-06,
+      "raise": 0.26733134414428017
+    },
+    "[0,\"J\",\"K\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"K\"}]]": {
+      "check": 0.5177793666417323,
+      "bet": 0.4822206333582677
+    },
+    "[1,\"Q\",\"J\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":1},{\"public_card\":\"J\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":0}]]": {
+      "fold": 0.993286449645647,
+      "call": 0.006713550354352991
+    },
+    "[0,\"J\",\"J\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":1},{\"public_card\":\"J\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1}]]": {
+      "fold": 4.7326248992754136e-08,
+      "call": 4.7326248992754136e-08,
+      "raise": 0.9999999053475019
+    },
+    "[1,\"Q\",\"J\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":1},{\"public_card\":\"J\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0}]]": {
+      "check": 0.9999385933692745,
+      "bet": 6.140663072558881e-05
+    },
+    "[0,\"J\",\"J\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":1},{\"public_card\":\"J\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":1}]]": {
+      "fold": 1.6529249687762962e-06,
+      "call": 0.9999983470750312
+    },
+    "[1,\"Q\",\"J\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":1},{\"public_card\":\"J\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0}]]": {
+      "fold": 0.999984774710448,
+      "call": 1.0375227974269438e-06,
+      "raise": 1.4187766754549979e-05
+    },
+    "[0,\"J\",\"J\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":1},{\"public_card\":\"J\"}]]": {
+      "check": 0.958820823199462,
+      "bet": 0.041179176800538
+    },
+    "[1,\"Q\",\"J\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"J\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":0}]]": {
+      "fold": 0.915658146477035,
+      "call": 0.08434185352296493
+    },
+    "[0,\"J\",\"J\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"J\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1}]]": {
+      "fold": 2.879256599166958e-06,
+      "call": 2.879256599166958e-06,
+      "raise": 0.9999942414868017
+    },
+    "[1,\"Q\",\"J\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"J\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0}]]": {
+      "check": 0.5105759496210925,
+      "bet": 0.48942405037890746
+    },
+    "[0,\"J\",\"J\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"J\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":1}]]": {
+      "fold": 7.197921969904585e-07,
+      "call": 0.999999280207803
+    },
+    "[1,\"Q\",\"J\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"J\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0}]]": {
+      "fold": 0.9834813820308576,
+      "call": 0.002957359430907783,
+      "raise": 0.013561258538234623
+    },
+    "[0,\"J\",\"J\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"J\"}]]": {
+      "check": 0.14285340840731509,
+      "bet": 0.8571465915926849
+    },
+    "[1,\"Q\",\"J\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"J\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":0}]]": {
+      "fold": 0.454024616332634,
+      "call": 0.5459753836673659
+    },
+    "[0,\"J\",\"J\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"J\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1}]]": {
+      "fold": 0.004792531324199678,
+      "call": 0.004792531324199678,
+      "raise": 0.9904149373516006
+    },
+    "[1,\"Q\",\"J\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"J\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0}]]": {
+      "check": 0.9999840023058766,
+      "bet": 1.5997694123412437e-05
+    },
+    "[0,\"J\",\"J\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"J\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":1}]]": {
+      "fold": 1.25527792826932e-06,
+      "call": 0.9999987447220717
+    },
+    "[1,\"Q\",\"J\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"J\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0}]]": {
+      "fold": 0.9746643986246026,
+      "call": 1.962878107145966e-06,
+      "raise": 0.025333638497290235
+    },
+    "[0,\"J\",\"J\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"J\"}]]": {
+      "check": 0.00017458536908203365,
+      "bet": 0.999825414630918
+    },
+    "[1,\"Q\",null,[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":0}]]": {
+      "fold": 9.562918247608048e-07,
+      "call": 0.9999990437081753
+    },
+    "[1,\"Q\",null,[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0}]]": {
+      "check": 0.15152887701143722,
+      "bet": 0.8484711229885628
+    },
+    "[1,\"Q\",\"J\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"J\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":0}]]": {
+      "fold": 0.9527652819972203,
+      "call": 0.04723471800277967
+    },
+    "[0,\"J\",\"J\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"J\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1}]]": {
+      "fold": 4.8271107368593275e-06,
+      "call": 4.8271107368593275e-06,
+      "raise": 0.9999903457785262
+    },
+    "[1,\"Q\",\"J\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"J\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0}]]": {
+      "check": 0.9997766675870688,
+      "bet": 0.00022333241293121735
+    },
+    "[0,\"J\",\"J\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"J\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":1}]]": {
+      "fold": 8.486891997512687e-07,
+      "call": 0.9999991513108003
+    },
+    "[1,\"Q\",\"J\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"J\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0}]]": {
+      "fold": 0.9777454145635008,
+      "call": 0.0006048275599081121,
+      "raise": 0.021649757876590958
+    },
+    "[0,\"J\",\"J\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"J\"}]]": {
+      "check": 0.10491431860119596,
+      "bet": 0.8950856813988041
+    },
+    "[1,\"Q\",\"J\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"J\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":0}]]": {
+      "fold": 0.9901199703620969,
+      "call": 0.009880029637903055
+    },
+    "[0,\"J\",\"J\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"J\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1}]]": {
+      "fold": 0.005121613494728711,
+      "call": 0.005121613494728711,
+      "raise": 0.9897567730105427
+    },
+    "[1,\"Q\",\"J\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"J\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0}]]": {
+      "check": 0.9998952778032479,
+      "bet": 0.00010472219675199736
+    },
+    "[0,\"J\",\"J\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"J\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":1}]]": {
+      "fold": 3.798545146139483e-07,
+      "call": 0.9999996201454853
+    },
+    "[1,\"Q\",\"J\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"J\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0}]]": {
+      "fold": 0.9969544350332615,
+      "call": 9.069286749583207e-07,
+      "raise": 0.0030446580380635475
+    },
+    "[0,\"J\",\"J\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"J\"}]]": {
+      "check": 4.944219683415583e-05,
+      "bet": 0.9999505578031659
+    },
+    "[1,\"Q\",null,[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0}]]": {
+      "fold": 0.0050521997951958175,
+      "call": 0.627381858461818,
+      "raise": 0.36756594174298624
+    },
+    "[1,\"Q\",\"Q\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":1},{\"public_card\":\"Q\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":0}]]": {
+      "fold": 4.1225684737853485e-07,
+      "call": 0.9999995877431526
+    },
+    "[1,\"Q\",\"Q\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":1},{\"public_card\":\"Q\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0}]]": {
+      "check": 8.245130149347974e-07,
+      "bet": 0.999999175486985
+    },
+    "[1,\"Q\",\"Q\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":1},{\"public_card\":\"Q\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0}]]": {
+      "fold": 5.496753432898649e-07,
+      "call": 6.549820565035586e-06,
+      "raise": 0.9999929005040917
+    },
+    "[1,\"Q\",\"Q\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"Q\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":0}]]": {
+      "fold": 7.362510417054241e-08,
+      "call": 0.9999999263748959
+    },
+    "[1,\"Q\",\"Q\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"Q\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0}]]": {
+      "check": 1.4725018665846415e-07,
+      "bet": 0.9999998527498134
+    },
+    "[1,\"Q\",\"Q\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"Q\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0}]]": {
+      "fold": 9.816679110564276e-08,
+      "call": 4.786944584762334e-06,
+      "raise": 0.9999951148886241
+    },
+    "[1,\"Q\",\"Q\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"Q\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":0}]]": {
+      "fold": 3.68125845785197e-08,
+      "call": 0.9999999631874155
+    },
+    "[1,\"Q\",\"Q\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"Q\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0}]]": {
+      "check": 7.362516373637426e-08,
+      "bet": 0.9999999263748363
+    },
+    "[1,\"Q\",\"Q\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"Q\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0}]]": {
+      "fold": 4.908344249091616e-08,
+      "call": 4.908344249091616e-08,
+      "raise": 0.9999999018331149
+    },
+    "[1,\"Q\",\"Q\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"Q\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":0}]]": {
+      "fold": 6.638038494742868e-08,
+      "call": 0.999999933619615
+    },
+    "[1,\"Q\",\"Q\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"Q\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0}]]": {
+      "check": 1.3276075226943767e-07,
+      "bet": 0.9999998672392476
+    },
+    "[1,\"Q\",\"Q\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"Q\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0}]]": {
+      "fold": 8.850716817962512e-08,
+      "call": 1.604303419956994e-06,
+      "raise": 0.9999983071894119
+    },
+    "[1,\"Q\",\"Q\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"Q\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":0}]]": {
+      "fold": 1.1330171937150197e-07,
+      "call": 0.9999998866982805
+    },
+    "[1,\"Q\",\"Q\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"Q\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0}]]": {
+      "check": 2.2660338739389714e-07,
+      "bet": 0.9999997733966126
+    },
+    "[1,\"Q\",\"Q\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"Q\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0}]]": {
+      "fold": 1.5106892492926476e-07,
+      "call": 2.870309573656031e-06,
+      "raise": 0.9999969786215015
+    },
+    "[1,\"Q\",\"K\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":1},{\"public_card\":\"K\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":0}]]": {
+      "fold": 0.006831844817152949,
+      "call": 0.993168155182847
+    },
+    "[1,\"Q\",\"K\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":1},{\"public_card\":\"K\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0}]]": {
+      "check": 0.7920221892312544,
+      "bet": 0.20797781076874555
+    },
+    "[1,\"Q\",\"K\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":1},{\"public_card\":\"K\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0}]]": {
+      "fold": 0.23973508644154543,
+      "call": 0.7599751709189797,
+      "raise": 0.0002897426394749042
+    },
+    "[1,\"Q\",\"K\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"K\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":0}]]": {
+      "fold": 0.9918448510605012,
+      "call": 0.008155148939498773
+    },
+    "[1,\"Q\",\"K\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"K\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0}]]": {
+      "check": 0.6683653451758047,
+      "bet": 0.33163465482419524
+    },
+    "[1,\"Q\",\"K\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"K\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0}]]": {
+      "fold": 0.5493992534831338,
+      "call": 0.4326352763115095,
+      "raise": 0.017965470205356705
+    },
+    "[1,\"Q\",\"K\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"K\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":0}]]": {
+      "fold": 0.9998166768801848,
+      "call": 0.00018332311981517467
+    },
+    "[1,\"Q\",\"K\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"K\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0}]]": {
+      "check": 0.849598051479159,
+      "bet": 0.15040194852084102
+    },
+    "[1,\"Q\",\"K\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"K\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0}]]": {
+      "fold": 0.6860618896209475,
+      "call": 0.30376906671571086,
+      "raise": 0.010169043663341664
+    },
+    "[1,\"Q\",\"K\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"K\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":0}]]": {
+      "fold": 0.9673707047045054,
+      "call": 0.0326292952954946
+    },
+    "[1,\"Q\",\"K\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"K\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0}]]": {
+      "check": 0.637134789702463,
+      "bet": 0.362865210297537
+    },
+    "[1,\"Q\",\"K\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"K\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0}]]": {
+      "fold": 0.6922411137204951,
+      "call": 0.2881029720253767,
+      "raise": 0.019655914254128142
+    },
+    "[1,\"Q\",\"K\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"K\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":0}]]": {
+      "fold": 0.9395138419436222,
+      "call": 0.06048615805637776
+    },
+    "[1,\"Q\",\"K\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"K\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0}]]": {
+      "check": 0.5720446659583146,
+      "bet": 0.4279553340416853
+    },
+    "[1,\"Q\",\"K\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"K\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0}]]": {
+      "fold": 0.48286588483117554,
+      "call": 0.50622766797276,
+      "raise": 0.01090644719606453
+    },
+    "[1,\"K\",\"J\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":1},{\"public_card\":\"J\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":0}]]": {
+      "fold": 0.09216272090392612,
+      "call": 0.9078372790960738
+    },
+    "[1,\"K\",\"J\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":1},{\"public_card\":\"J\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0}]]": {
+      "check": 0.999423081952947,
+      "bet": 0.0005769180470530346
+    },
+    "[1,\"K\",\"J\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":1},{\"public_card\":\"J\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0}]]": {
+      "fold": 0.9991624039440581,
+      "call": 0.0001766704079480177,
+      "raise": 0.0006609256479938136
+    },
+    "[1,\"K\",\"J\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"J\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":0}]]": {
+      "fold": 0.024383681182524496,
+      "call": 0.9756163188174756
+    },
+    "[1,\"K\",\"J\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"J\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0}]]": {
+      "check": 0.8404128687201637,
+      "bet": 0.1595871312798362
+    },
+    "[1,\"K\",\"J\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"J\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0}]]": {
+      "fold": 0.24754702679520174,
+      "call": 0.7473550634210039,
+      "raise": 0.00509790978379438
+    },
+    "[1,\"K\",\"J\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"J\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":0}]]": {
+      "fold": 0.00011804357310139644,
+      "call": 0.9998819564268986
+    },
+    "[1,\"K\",\"J\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"J\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0}]]": {
+      "check": 0.6211705435998179,
+      "bet": 0.37882945640018206
+    },
+    "[1,\"K\",\"J\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"J\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0}]]": {
+      "fold": 0.15571548272668145,
+      "call": 0.8203353734528327,
+      "raise": 0.023949143820485904
+    },
+    "[1,\"K\",null,[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":0}]]": {
+      "fold": 1.252185728754775e-07,
+      "call": 0.999999874781427
+    },
+    "[1,\"K\",null,[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0}]]": {
+      "check": 0.002244408594036271,
+      "bet": 0.9977555914059637
+    },
+    "[1,\"K\",\"J\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"J\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":0}]]": {
+      "fold": 0.24522993232652088,
+      "call": 0.7547700676734792
+    },
+    "[1,\"K\",\"J\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"J\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0}]]": {
+      "check": 0.51900100295147,
+      "bet": 0.48099899704853
+    },
+    "[1,\"K\",\"J\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"J\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0}]]": {
+      "fold": 0.16963732299779036,
+      "call": 0.8155535033971532,
+      "raise": 0.014809173605056385
+    },
+    "[1,\"K\",\"J\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"J\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":0}]]": {
+      "fold": 1.4624914812801969e-05,
+      "call": 0.9999853750851873
+    },
+    "[1,\"K\",\"J\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"J\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0}]]": {
+      "check": 0.6033070001403685,
+      "bet": 0.3966929998596315
+    },
+    "[1,\"K\",\"J\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"J\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0}]]": {
+      "fold": 0.06379675855857489,
+      "call": 0.9011622028785545,
+      "raise": 0.0350410385628707
+    },
+    "[1,\"K\",null,[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0}]]": {
+      "fold": 1.665833749791758e-07,
+      "call": 0.4030025717890786,
+      "raise": 0.5969972616275465
+    },
+    "[1,\"K\",\"Q\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":1},{\"public_card\":\"Q\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":0}]]": {
+      "fold": 0.029390771075047405,
+      "call": 0.9706092289249525
+    },
+    "[1,\"K\",\"Q\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":1},{\"public_card\":\"Q\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0}]]": {
+      "check": 0.9990529999077105,
+      "bet": 0.0009470000922895423
+    },
+    "[1,\"K\",\"Q\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":1},{\"public_card\":\"Q\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0}]]": {
+      "fold": 0.001367032850910026,
+      "call": 0.9966397221400008,
+      "raise": 0.0019932450090891815
+    },
+    "[1,\"K\",\"Q\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"Q\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":0}]]": {
+      "fold": 0.9676843413473549,
+      "call": 0.03231565865264508
+    },
+    "[1,\"K\",\"Q\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"Q\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0}]]": {
+      "check": 0.7178402914781254,
+      "bet": 0.2821597085218745
+    },
+    "[1,\"K\",\"Q\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"Q\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0}]]": {
+      "fold": 0.5532522633774876,
+      "call": 0.4368998498689491,
+      "raise": 0.009847886753563267
+    },
+    "[1,\"K\",\"Q\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"Q\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":0}]]": {
+      "fold": 0.6126953205007458,
+      "call": 0.38730467949925423
+    },
+    "[1,\"K\",\"Q\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"Q\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0}]]": {
+      "check": 0.4412653685443654,
+      "bet": 0.5587346314556346
+    },
+    "[1,\"K\",\"Q\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"Q\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0}]]": {
+      "fold": 0.36089697784813934,
+      "call": 0.6222027195468414,
+      "raise": 0.01690030260501931
+    },
+    "[1,\"K\",\"Q\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"Q\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":0}]]": {
+      "fold": 0.9997567277813892,
+      "call": 0.00024327221861068709
+    },
+    "[1,\"K\",\"Q\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"Q\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0}]]": {
+      "check": 0.9825097581038051,
+      "bet": 0.017490241896194848
+    },
+    "[1,\"K\",\"Q\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"Q\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0}]]": {
+      "fold": 0.6776502756843584,
+      "call": 0.32042937854625436,
+      "raise": 0.001920345769387302
+    },
+    "[1,\"K\",\"Q\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"Q\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":0}]]": {
+      "fold": 0.533386555964084,
+      "call": 0.46661344403591604
+    },
+    "[1,\"K\",\"Q\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"Q\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0}]]": {
+      "check": 0.5325819635389041,
+      "bet": 0.4674180364610961
+    },
+    "[1,\"K\",\"Q\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"Q\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0}]]": {
+      "fold": 0.3717459721178209,
+      "call": 0.556003876863433,
+      "raise": 0.072250151018746
+    },
+    "[1,\"K\",\"K\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":1},{\"public_card\":\"K\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":0}]]": {
+      "fold": 2.7834612365565423e-05,
+      "call": 0.9999721653876344
+    },
+    "[1,\"K\",\"K\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":1},{\"public_card\":\"K\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0}]]": {
+      "check": 5.5666125841061494e-05,
+      "bet": 0.999944333874159
+    },
+    "[1,\"K\",\"K\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":1},{\"public_card\":\"K\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0}]]": {
+      "fold": 3.7110750560707656e-05,
+      "call": 0.0001788006497542841,
+      "raise": 0.999784088599685
+    },
+    "[1,\"K\",\"K\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"K\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":0}]]": {
+      "fold": 6.260929427758527e-08,
+      "call": 0.9999999373907057
+    },
+    "[1,\"K\",\"K\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"K\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0}]]": {
+      "check": 1.2521857287547757e-07,
+      "bet": 0.9999998747814272
+    },
+    "[1,\"K\",\"K\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"K\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0}]]": {
+      "fold": 8.347904858365171e-08,
+      "call": 5.8918588613535135e-06,
+      "raise": 0.9999940246620901
+    },
+    "[1,\"K\",\"K\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"K\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":0}]]": {
+      "fold": 3.130464909875462e-08,
+      "call": 0.9999999686953508
+    },
+    "[1,\"K\",\"K\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"K\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0}]]": {
+      "check": 6.260929427758527e-08,
+      "bet": 0.9999999373907057
+    },
+    "[1,\"K\",\"K\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"K\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0}]]": {
+      "fold": 4.173952951839017e-08,
+      "call": 4.173952951839017e-08,
+      "raise": 0.9999999165209409
+    },
+    "[1,\"K\",\"K\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"K\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":0}]]": {
+      "fold": 1.0333892453138924e-07,
+      "call": 0.9999998966610754
+    },
+    "[1,\"K\",\"K\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"K\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0}]]": {
+      "check": 2.0667780634705405e-07,
+      "bet": 0.9999997933221937
+    },
+    "[1,\"K\",\"K\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"K\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0}]]": {
+      "fold": 1.3778520423136934e-07,
+      "call": 7.588588831565876e-07,
+      "raise": 0.9999991033559126
+    },
+    "[1,\"K\",\"K\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"K\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":0}]]": {
+      "fold": 6.975886194451209e-08,
+      "call": 0.999999930241138
+    },
+    "[1,\"K\",\"K\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"K\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0}]]": {
+      "check": 1.3951770442383163e-07,
+      "bet": 0.9999998604822955
+    },
+    "[1,\"K\",\"K\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"K\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0}]]": {
+      "fold": 9.301180294922108e-08,
+      "call": 1.3060433820819194e-06,
+      "raise": 0.9999986009448149
+    },
+    "[1,\"J\",\"J\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":1},{\"public_card\":\"J\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":0}]]": {
+      "fold": 8.78236840427617e-08,
+      "call": 0.999999912176316
+    },
+    "[0,\"Q\",\"J\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":1},{\"public_card\":\"J\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1}]]": {
+      "fold": 0.999997563737726,
+      "call": 1.8862914285611282e-07,
+      "raise": 2.247633131059885e-06
+    },
+    "[1,\"J\",\"J\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":1},{\"public_card\":\"J\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0}]]": {
+      "check": 1.7564733723353092e-07,
+      "bet": 0.9999998243526628
+    },
+    "[0,\"Q\",\"J\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":1},{\"public_card\":\"J\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":1}]]": {
+      "fold": 0.9740003901175631,
+      "call": 0.02599960988243677
+    },
+    "[1,\"J\",\"J\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":1},{\"public_card\":\"J\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0}]]": {
+      "fold": 1.1709822482235436e-07,
+      "call": 0.2603379907651262,
+      "raise": 0.739661892136649
+    },
+    "[0,\"Q\",\"J\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":1},{\"public_card\":\"J\"}]]": {
+      "check": 0.9999906034877257,
+      "bet": 9.39651227423377e-06
+    },
+    "[1,\"J\",\"J\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"J\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":0}]]": {
+      "fold": 2.1637781634401529e-07,
+      "call": 0.9999997836221837
+    },
+    "[0,\"Q\",\"J\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"J\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1}]]": {
+      "fold": 0.9885261607839457,
+      "call": 4.502584210631878e-06,
+      "raise": 0.011469336631843645
+    },
+    "[1,\"J\",\"J\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"J\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0}]]": {
+      "check": 4.32755445410674e-07,
+      "bet": 0.9999995672445545
+    },
+    "[0,\"Q\",\"J\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"J\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":1}]]": {
+      "fold": 0.9999679654290081,
+      "call": 3.203457099189045e-05
+    },
+    "[1,\"J\",\"J\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"J\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0}]]": {
+      "fold": 2.8850363027378266e-07,
+      "call": 8.127998441806179e-06,
+      "raise": 0.999991583497928
+    },
+    "[0,\"Q\",\"J\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"J\"}]]": {
+      "check": 0.973137811240938,
+      "bet": 0.02686218875906209
+    },
+    "[1,\"J\",\"J\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"J\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":0}]]": {
+      "fold": 1.0819165643648818e-07,
+      "call": 0.9999998918083436
+    },
+    "[0,\"Q\",\"J\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"J\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1}]]": {
+      "fold": 0.9999580297798475,
+      "call": 1.2021816732331677e-05,
+      "raise": 2.9948403420098405e-05
+    },
+    "[1,\"J\",\"J\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"J\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0}]]": {
+      "check": 2.163832660512484e-07,
+      "bet": 0.999999783616734
+    },
+    "[0,\"Q\",\"J\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"J\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":1}]]": {
+      "fold": 0.9999492530989039,
+      "call": 5.0746901096074234e-05
+    },
+    "[1,\"J\",\"J\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"J\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0}]]": {
+      "fold": 1.4425551070083222e-07,
+      "call": 1.4425551070083222e-07,
+      "raise": 0.9999997114889786
+    },
+    "[0,\"Q\",\"J\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"J\"}]]": {
+      "check": 0.9815516943860058,
+      "bet": 0.018448305613994312
+    },
+    "[0,\"Q\",null,[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1}]]": {
+      "fold": 0.003279697042017473,
+      "call": 0.8442287522106524,
+      "raise": 0.15249155074733006
+    },
+    "[1,\"J\",\"J\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"J\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":0}]]": {
+      "fold": 3.195372072214379e-07,
+      "call": 0.9999996804627928
+    },
+    "[0,\"Q\",\"J\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"J\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1}]]": {
+      "fold": 0.9999829500073398,
+      "call": 3.311561630312026e-07,
+      "raise": 1.6718836497170286e-05
+    },
+    "[1,\"J\",\"J\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"J\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0}]]": {
+      "check": 6.390740060270297e-07,
+      "bet": 0.999999360925994
+    },
+    "[0,\"Q\",\"J\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"J\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":1}]]": {
+      "fold": 0.9999802398532832,
+      "call": 1.9760146716769105e-05
+    },
+    "[1,\"J\",\"J\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"J\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0}]]": {
+      "fold": 4.260493373513531e-07,
+      "call": 5.651087557046514e-06,
+      "raise": 0.9999939228631056
+    },
+    "[0,\"Q\",\"J\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"J\"}]]": {
+      "check": 0.9821016480253224,
+      "bet": 0.017898351974677578
+    },
+    "[1,\"J\",\"J\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"J\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":0}]]": {
+      "fold": 7.343377137795289e-07,
+      "call": 0.9999992656622863
+    },
+    "[0,\"Q\",\"J\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"J\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1}]]": {
+      "fold": 0.9999989430271643,
+      "call": 1.9266165072417546e-07,
+      "raise": 8.643111849716312e-07
+    },
+    "[1,\"J\",\"J\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"J\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0}]]": {
+      "check": 1.468673270554714e-06,
+      "bet": 0.9999985313267294
+    },
+    "[0,\"Q\",\"J\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"J\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":1}]]": {
+      "fold": 0.9996868368352911,
+      "call": 0.00031316316470877454
+    },
+    "[1,\"J\",\"J\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"J\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0}]]": {
+      "fold": 9.791155137031427e-07,
+      "call": 1.8603194760359717e-05,
+      "raise": 0.999980417689726
+    },
+    "[0,\"Q\",\"J\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"J\"}]]": {
+      "check": 0.9997844123546612,
+      "bet": 0.0002155876453388212
+    },
+    "[0,\"Q\",null,[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":1}]]": {
+      "fold": 1.6785892881907575e-07,
+      "call": 0.9999998321410712
+    },
+    "[0,\"Q\",null,[]]": {
+      "check": 0.2556992224760045,
+      "bet": 0.7443007775239955
+    },
+    "[0,\"Q\",\"Q\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":1},{\"public_card\":\"Q\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1}]]": {
+      "fold": 4.5020057049567246e-07,
+      "call": 4.5020057049567246e-07,
+      "raise": 0.999999099598859
+    },
+    "[0,\"Q\",\"Q\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":1},{\"public_card\":\"Q\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":1}]]": {
+      "fold": 3.827880586412586e-07,
+      "call": 0.9999996172119413
+    },
+    "[0,\"Q\",\"Q\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":1},{\"public_card\":\"Q\"}]]": {
+      "check": 0.36177305464336434,
+      "bet": 0.6382269453566355
+    },
+    "[0,\"Q\",\"Q\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"Q\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1}]]": {
+      "fold": 5.352880267241748e-06,
+      "call": 5.352880267241748e-06,
+      "raise": 0.9999892942394655
+    },
+    "[0,\"Q\",\"Q\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"Q\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":1}]]": {
+      "fold": 9.763401717903944e-08,
+      "call": 0.9999999023659828
+    },
+    "[0,\"Q\",\"Q\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"Q\"}]]": {
+      "check": 0.01201360462442044,
+      "bet": 0.9879863953755796
+    },
+    "[0,\"Q\",\"Q\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"Q\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1}]]": {
+      "fold": 4.0894708691573366e-07,
+      "call": 4.0894708691573366e-07,
+      "raise": 0.9999991821058262
+    },
+    "[0,\"Q\",\"Q\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"Q\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":1}]]": {
+      "fold": 4.126303492262408e-06,
+      "call": 0.9999958736965078
+    },
+    "[0,\"Q\",\"Q\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"Q\"}]]": {
+      "check": 0.8705788323324513,
+      "bet": 0.12942116766754883
+    },
+    "[0,\"Q\",\"Q\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"Q\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1}]]": {
+      "fold": 1.2575276778139475e-07,
+      "call": 1.2575276778139475e-07,
+      "raise": 0.9999997484944645
+    },
+    "[0,\"Q\",\"Q\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"Q\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":1}]]": {
+      "fold": 1.5120908271830265e-07,
+      "call": 0.9999998487909173
+    },
+    "[0,\"Q\",\"Q\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"Q\"}]]": {
+      "check": 0.4449442923617556,
+      "bet": 0.5550557076382444
+    },
+    "[0,\"Q\",\"Q\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"Q\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1}]]": {
+      "fold": 5.65054248254361e-07,
+      "call": 5.65054248254361e-07,
+      "raise": 0.9999988698915036
+    },
+    "[0,\"Q\",\"Q\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"Q\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":1}]]": {
+      "fold": 4.415069131074184e-08,
+      "call": 0.9999999558493087
+    },
+    "[0,\"Q\",\"Q\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"Q\"}]]": {
+      "check": 0.04951116272295131,
+      "bet": 0.9504888372770487
+    },
+    "[0,\"Q\",\"K\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":1},{\"public_card\":\"K\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1}]]": {
+      "fold": 0.0032170612973167474,
+      "call": 0.9908078644276436,
+      "raise": 0.005975074275039768
+    },
+    "[0,\"Q\",\"K\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":1},{\"public_card\":\"K\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":1}]]": {
+      "fold": 0.7506312822346571,
+      "call": 0.24936871776534286
+    },
+    "[0,\"Q\",\"K\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":1},{\"public_card\":\"K\"}]]": {
+      "check": 0.5202155188123277,
+      "bet": 0.4797844811876723
+    },
+    "[0,\"Q\",\"K\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"K\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1}]]": {
+      "fold": 0.4408187955286921,
+      "call": 0.5591458701064141,
+      "raise": 3.5334364893769325e-05
+    },
+    "[0,\"Q\",\"K\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"K\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":1}]]": {
+      "fold": 0.9989195682642662,
+      "call": 0.0010804317357338705
+    },
+    "[0,\"Q\",\"K\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"K\"}]]": {
+      "check": 0.9896748537308411,
+      "bet": 0.010325146269158864
+    },
+    "[0,\"Q\",\"K\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"K\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1}]]": {
+      "fold": 0.3619454583873584,
+      "call": 0.6375550380826767,
+      "raise": 0.000499503529964781
+    },
+    "[0,\"Q\",\"K\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"K\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":1}]]": {
+      "fold": 0.9998600283808556,
+      "call": 0.00013997161914428764
+    },
+    "[0,\"Q\",\"K\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"K\"}]]": {
+      "check": 0.009543876661601633,
+      "bet": 0.9904561233383984
+    },
+    "[0,\"Q\",\"K\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"K\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1}]]": {
+      "fold": 0.4474271726818843,
+      "call": 0.5024195653022893,
+      "raise": 0.05015326201582647
+    },
+    "[0,\"Q\",\"K\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"K\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":1}]]": {
+      "fold": 0.7949835408863921,
+      "call": 0.20501645911360797
+    },
+    "[0,\"Q\",\"K\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"K\"}]]": {
+      "check": 0.5136656905759439,
+      "bet": 0.4863343094240561
+    },
+    "[0,\"Q\",\"K\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"K\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1}]]": {
+      "fold": 0.679125755829214,
+      "call": 0.3096348305170445,
+      "raise": 0.011239413653741467
+    },
+    "[0,\"Q\",\"K\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"K\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":1}]]": {
+      "fold": 0.9998813263807839,
+      "call": 0.00011867361921605818
+    },
+    "[0,\"Q\",\"K\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"K\"}]]": {
+      "check": 0.8764608083139448,
+      "bet": 0.12353919168605515
+    },
+    "[0,\"K\",\"J\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":1},{\"public_card\":\"J\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1}]]": {
+      "fold": 0.9999826889101906,
+      "call": 1.1378013930081506e-05,
+      "raise": 5.933075879381144e-06
+    },
+    "[0,\"K\",\"J\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":1},{\"public_card\":\"J\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":1}]]": {
+      "fold": 0.9529472084827733,
+      "call": 0.04705279151722674
+    },
+    "[0,\"K\",\"J\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":1},{\"public_card\":\"J\"}]]": {
+      "check": 0.9999911611065491,
+      "bet": 8.838893450992928e-06
+    },
+    "[0,\"K\",\"J\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"J\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1}]]": {
+      "fold": 1.0364179042634764e-05,
+      "call": 0.9995782215447464,
+      "raise": 0.0004114142762110088
+    },
+    "[0,\"K\",\"J\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"J\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":1}]]": {
+      "fold": 0.12249020023803249,
+      "call": 0.8775097997619674
+    },
+    "[0,\"K\",\"J\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"J\"}]]": {
+      "check": 0.999879437086192,
+      "bet": 0.00012056291380799076
+    },
+    "[0,\"K\",\"J\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"J\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1}]]": {
+      "fold": 1.1710402765970613e-06,
+      "call": 0.9999026041116311,
+      "raise": 9.622484809219817e-05
+    },
+    "[0,\"K\",\"J\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"J\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":1}]]": {
+      "fold": 0.4968371419846715,
+      "call": 0.5031628580153286
+    },
+    "[0,\"K\",\"J\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"J\"}]]": {
+      "check": 0.9427631768863499,
+      "bet": 0.05723682311365002
+    },
+    "[0,\"K\",null,[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1}]]": {
+      "fold": 3.4887891966837716e-07,
+      "call": 0.30654364998980477,
+      "raise": 0.6934560011312756
+    },
+    "[0,\"K\",\"J\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"J\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1}]]": {
+      "fold": 0.030840217555327735,
+      "call": 0.9623081892913421,
+      "raise": 0.00685159315333024
+    },
+    "[0,\"K\",\"J\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"J\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":1}]]": {
+      "fold": 0.61205998187719,
+      "call": 0.38794001812281004
+    },
+    "[0,\"K\",\"J\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"J\"}]]": {
+      "check": 0.9807925780521547,
+      "bet": 0.019207421947845298
+    },
+    "[0,\"K\",\"J\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"J\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1}]]": {
+      "fold": 1.4312843960195359e-05,
+      "call": 0.9999786016059584,
+      "raise": 7.085550081363886e-06
+    },
+    "[0,\"K\",\"J\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"J\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":1}]]": {
+      "fold": 0.28602857947172455,
+      "call": 0.7139714205282754
+    },
+    "[0,\"K\",\"J\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"J\"}]]": {
+      "check": 0.8970239690971088,
+      "bet": 0.10297603090289115
+    },
+    "[0,\"K\",null,[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":1}]]": {
+      "fold": 1.6411960230732402e-07,
+      "call": 0.9999998358803978
+    },
+    "[0,\"K\",null,[]]": {
+      "check": 0.23874095794827938,
+      "bet": 0.7612590420517206
+    },
+    "[0,\"K\",\"Q\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":1},{\"public_card\":\"Q\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1}]]": {
+      "fold": 0.5173476244517599,
+      "call": 0.47943839313269565,
+      "raise": 0.003213982415544576
+    },
+    "[0,\"K\",\"Q\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":1},{\"public_card\":\"Q\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":1}]]": {
+      "fold": 0.014865932264394555,
+      "call": 0.9851340677356054
+    },
+    "[0,\"K\",\"Q\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":1},{\"public_card\":\"Q\"}]]": {
+      "check": 0.9980445295024613,
+      "bet": 0.001955470497538736
+    },
+    "[0,\"K\",\"Q\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"Q\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1}]]": {
+      "fold": 0.45211971353866265,
+      "call": 0.5472819540712943,
+      "raise": 0.0005983323900429571
+    },
+    "[0,\"K\",\"Q\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"Q\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":1}]]": {
+      "fold": 0.9997136061872889,
+      "call": 0.0002863938127112159
+    },
+    "[0,\"K\",\"Q\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"Q\"}]]": {
+      "check": 0.12739831918500985,
+      "bet": 0.8726016808149901
+    },
+    "[0,\"K\",\"Q\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"Q\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1}]]": {
+      "fold": 0.28806284707177215,
+      "call": 0.6862281400270676,
+      "raise": 0.02570901290116036
+    },
+    "[0,\"K\",\"Q\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"Q\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":1}]]": {
+      "fold": 0.9868532010864483,
+      "call": 0.013146798913551656
+    },
+    "[0,\"K\",\"Q\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"Q\"}]]": {
+      "check": 0.9926180159481894,
+      "bet": 0.007381984051810532
+    },
+    "[0,\"K\",\"Q\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"Q\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1}]]": {
+      "fold": 0.5066501641198589,
+      "call": 0.4933248035204797,
+      "raise": 2.5032359661431985e-05
+    },
+    "[0,\"K\",\"Q\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"Q\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":1}]]": {
+      "fold": 0.9992914572931582,
+      "call": 0.0007085427068418497
+    },
+    "[0,\"K\",\"Q\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"Q\"}]]": {
+      "check": 0.99063701547797,
+      "bet": 0.00936298452203002
+    },
+    "[0,\"K\",\"Q\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"Q\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1}]]": {
+      "fold": 0.21595342690168504,
+      "call": 0.7471169839273892,
+      "raise": 0.03692958917092583
+    },
+    "[0,\"K\",\"Q\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"Q\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":1}]]": {
+      "fold": 0.6106301057686222,
+      "call": 0.38936989423137774
+    },
+    "[0,\"K\",\"Q\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"Q\"}]]": {
+      "check": 0.3346774378122889,
+      "bet": 0.665322562187711
+    },
+    "[0,\"K\",\"K\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":1},{\"public_card\":\"K\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1}]]": {
+      "fold": 0.0001033874619142299,
+      "call": 0.0001033874619142299,
+      "raise": 0.9997932250761715
+    },
+    "[0,\"K\",\"K\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":1},{\"public_card\":\"K\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":1}]]": {
+      "fold": 2.621014177437922e-07,
+      "call": 0.9999997378985822
+    },
+    "[0,\"K\",\"K\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":1},{\"public_card\":\"K\"}]]": {
+      "check": 0.0016872399864008949,
+      "bet": 0.9983127600135991
+    },
+    "[0,\"K\",\"K\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"K\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1}]]": {
+      "fold": 2.1407743792400107e-07,
+      "call": 2.1407743792400107e-07,
+      "raise": 0.9999995718451241
+    },
+    "[0,\"K\",\"K\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"K\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":1}]]": {
+      "fold": 2.497030440159745e-06,
+      "call": 0.9999975029695599
+    },
+    "[0,\"K\",\"K\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"K\"}]]": {
+      "check": 0.8860541331587836,
+      "bet": 0.11394586684121634
+    },
+    "[0,\"K\",\"K\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"K\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1}]]": {
+      "fold": 8.37590815511967e-05,
+      "call": 8.37590815511967e-05,
+      "raise": 0.9998324818368977
+    },
+    "[0,\"K\",\"K\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"K\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":1}]]": {
+      "fold": 1.259014731699812e-07,
+      "call": 0.9999998740985268
+    },
+    "[0,\"K\",\"K\",[{\"action\":\"check\",\"paid\":0,\"round\":0,\"seat\":0},{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":1},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"K\"}]]": {
+      "check": 0.0010010889348273922,
+      "bet": 0.9989989110651727
+    },
+    "[0,\"K\",\"K\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"K\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1}]]": {
+      "fold": 4.919537680875816e-07,
+      "call": 4.919537680875816e-07,
+      "raise": 0.9999990160924639
+    },
+    "[0,\"K\",\"K\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"K\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":1}]]": {
+      "fold": 9.232677818937013e-08,
+      "call": 0.9999999076732218
+    },
+    "[0,\"K\",\"K\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":1},{\"public_card\":\"K\"}]]": {
+      "check": 0.11120259189213481,
+      "bet": 0.8887974081078651
+    },
+    "[0,\"K\",\"K\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"K\"},{\"action\":\"check\",\"paid\":0,\"round\":1,\"seat\":0},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":1}]]": {
+      "fold": 5.638299360383754e-08,
+      "call": 5.638299360383754e-08,
+      "raise": 0.9999998872340127
+    },
+    "[0,\"K\",\"K\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"K\"},{\"action\":\"bet\",\"paid\":4,\"round\":1,\"seat\":0},{\"action\":\"raise\",\"paid\":8,\"round\":1,\"seat\":1}]]": {
+      "fold": 7.969035998377665e-08,
+      "call": 0.99999992030964
+    },
+    "[0,\"K\",\"K\",[{\"action\":\"bet\",\"paid\":2,\"round\":0,\"seat\":0},{\"action\":\"raise\",\"paid\":4,\"round\":0,\"seat\":1},{\"action\":\"call\",\"paid\":2,\"round\":0,\"seat\":0},{\"public_card\":\"K\"}]]": {
+      "check": 0.4851333672103387,
+      "bet": 0.5148666327896613
+    }
+  }
+}

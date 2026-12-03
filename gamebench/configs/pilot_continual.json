@@ -1,0 +1,37 @@
+{
+  "mode": "continual",
+  "games": [
+    "leduc",
+    "liars_dice"
+  ],
+  "models": {
+    "local_check": {
+      "provider": "local",
+      "model": "heuristic"
+    }
+  },
+  "opponents": {
+    "low_bluff": {
+      "kind": "style",
+      "bluff": 0.1,
+      "support_target": 0.85
+    },
+    "high_bluff": {
+      "kind": "style",
+      "bluff": 0.6,
+      "support_target": 0.35
+    }
+  },
+  "conditions": [
+    "none",
+    "history"
+  ],
+  "seed": 42,
+  "sequences": 3,
+  "games_per_sequence": 20,
+  "diagnostics": false,
+  "memory_games": null,
+  "curve_window": 5,
+  "bootstrap_samples": 1000,
+  "max_api_calls": 10000
+}

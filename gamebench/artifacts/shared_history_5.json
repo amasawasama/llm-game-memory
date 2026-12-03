@@ -1,0 +1,5851 @@
+{
+  "schema": "history-bank-v1",
+  "signature": "a0a1663f048be60d14f3ad2d0dd8a4617e43702605411cfb0378ed7b46a8016a",
+  "records": [
+    {
+      "game": "leduc",
+      "opponent": "low_bluff",
+      "sequence": 0,
+      "seat": 0,
+      "checkpoint": 5,
+      "records": [
+        {
+          "view": {
+            "game": "leduc",
+            "seat": 0,
+            "opponent_label": "B",
+            "private_card": "J",
+            "public_card": null,
+            "round": 0,
+            "pot": 8,
+            "contributions": [
+              3,
+              5
+            ],
+            "round_bets": [
+              2,
+              4
+            ],
+            "events": [
+              {
+                "seat": 0,
+                "action": "bet",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "seat": 1,
+                "action": "raise",
+                "round": 0,
+                "paid": 4
+              },
+              {
+                "seat": 0,
+                "action": "fold",
+                "round": 0,
+                "paid": 0
+              }
+            ],
+            "legal_actions": []
+          },
+          "net_return": -3.0
+        },
+        {
+          "view": {
+            "game": "leduc",
+            "seat": 0,
+            "opponent_label": "B",
+            "private_card": "J",
+            "public_card": null,
+            "round": 0,
+            "pot": 4,
+            "contributions": [
+              3,
+              1
+            ],
+            "round_bets": [
+              2,
+              0
+            ],
+            "events": [
+              {
+                "seat": 0,
+                "action": "bet",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "seat": 1,
+                "action": "fold",
+                "round": 0,
+                "paid": 0
+              }
+            ],
+            "legal_actions": []
+          },
+          "net_return": 1.0
+        },
+        {
+          "view": {
+            "game": "leduc",
+            "seat": 0,
+            "opponent_label": "B",
+            "private_card": "K",
+            "public_card": "Q",
+            "round": 1,
+            "pot": 6,
+            "contributions": [
+              1,
+              5
+            ],
+            "round_bets": [
+              0,
+              4
+            ],
+            "events": [
+              {
+                "seat": 0,
+                "action": "check",
+                "round": 0,
+                "paid": 0
+              },
+              {
+                "seat": 1,
+                "action": "check",
+                "round": 0,
+                "paid": 0
+              },
+              {
+                "public_card": "Q"
+              },
+              {
+                "seat": 0,
+                "action": "check",
+                "round": 1,
+                "paid": 0
+              },
+              {
+                "seat": 1,
+                "action": "bet",
+                "round": 1,
+                "paid": 4
+              },
+              {
+                "seat": 0,
+                "action": "fold",
+                "round": 1,
+                "paid": 0
+              }
+            ],
+            "legal_actions": []
+          },
+          "net_return": -1.0
+        },
+        {
+          "view": {
+            "game": "leduc",
+            "seat": 0,
+            "opponent_label": "B",
+            "private_card": "Q",
+            "public_card": "K",
+            "round": 1,
+            "pot": 10,
+            "contributions": [
+              5,
+              5
+            ],
+            "round_bets": [
+              4,
+              4
+            ],
+            "events": [
+              {
+                "seat": 0,
+                "action": "check",
+                "round": 0,
+                "paid": 0
+              },
+              {
+                "seat": 1,
+                "action": "check",
+                "round": 0,
+                "paid": 0
+              },
+              {
+                "public_card": "K"
+              },
+              {
+                "seat": 0,
+                "action": "check",
+                "round": 1,
+                "paid": 0
+              },
+              {
+                "seat": 1,
+                "action": "bet",
+                "round": 1,
+                "paid": 4
+              },
+              {
+                "seat": 0,
+                "action": "call",
+                "round": 1,
+                "paid": 4
+              }
+            ],
+            "legal_actions": [],
+            "revealed_cards": [
+              "Q",
+              "J"
+            ]
+          },
+          "net_return": 5.0
+        },
+        {
+          "view": {
+            "game": "leduc",
+            "seat": 0,
+            "opponent_label": "B",
+            "private_card": "Q",
+            "public_card": "Q",
+            "round": 1,
+            "pot": 10,
+            "contributions": [
+              5,
+              5
+            ],
+            "round_bets": [
+              4,
+              4
+            ],
+            "events": [
+              {
+                "seat": 0,
+                "action": "check",
+                "round": 0,
+                "paid": 0
+              },
+              {
+                "seat": 1,
+                "action": "check",
+                "round": 0,
+                "paid": 0
+              },
+              {
+                "public_card": "Q"
+              },
+              {
+                "seat": 0,
+                "action": "check",
+                "round": 1,
+                "paid": 0
+              },
+              {
+                "seat": 1,
+                "action": "bet",
+                "round": 1,
+                "paid": 4
+              },
+              {
+                "seat": 0,
+                "action": "call",
+                "round": 1,
+                "paid": 4
+              }
+            ],
+            "legal_actions": [],
+            "revealed_cards": [
+              "Q",
+              "K"
+            ]
+          },
+          "net_return": 5.0
+        }
+      ]
+    },
+    {
+      "game": "leduc",
+      "opponent": "low_bluff",
+      "sequence": 0,
+      "seat": 1,
+      "checkpoint": 5,
+      "records": [
+        {
+          "view": {
+            "game": "leduc",
+            "seat": 1,
+            "opponent_label": "B",
+            "private_card": "Q",
+            "public_card": "J",
+            "round": 1,
+            "pot": 10,
+            "contributions": [
+              5,
+              5
+            ],
+            "round_bets": [
+              4,
+              4
+            ],
+            "events": [
+              {
+                "seat": 0,
+                "action": "check",
+                "round": 0,
+                "paid": 0
+              },
+              {
+                "seat": 1,
+                "action": "check",
+                "round": 0,
+                "paid": 0
+              },
+              {
+                "public_card": "J"
+              },
+              {
+                "seat": 0,
+                "action": "bet",
+                "round": 1,
+                "paid": 4
+              },
+              {
+                "seat": 1,
+                "action": "call",
+                "round": 1,
+                "paid": 4
+              }
+            ],
+            "legal_actions": [],
+            "revealed_cards": [
+              "J",
+              "Q"
+            ]
+          },
+          "net_return": -5.0
+        },
+        {
+          "view": {
+            "game": "leduc",
+            "seat": 1,
+            "opponent_label": "B",
+            "private_card": "J",
+            "public_card": null,
+            "round": 0,
+            "pot": 4,
+            "contributions": [
+              1,
+              3
+            ],
+            "round_bets": [
+              0,
+              2
+            ],
+            "events": [
+              {
+                "seat": 0,
+                "action": "check",
+                "round": 0,
+                "paid": 0
+              },
+              {
+                "seat": 1,
+                "action": "bet",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "seat": 0,
+                "action": "fold",
+                "round": 0,
+                "paid": 0
+              }
+            ],
+            "legal_actions": []
+          },
+          "net_return": 1.0
+        },
+        {
+          "view": {
+            "game": "leduc",
+            "seat": 1,
+            "opponent_label": "B",
+            "private_card": "K",
+            "public_card": null,
+            "round": 0,
+            "pot": 4,
+            "contributions": [
+              3,
+              1
+            ],
+            "round_bets": [
+              2,
+              0
+            ],
+            "events": [
+              {
+                "seat": 0,
+                "action": "bet",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "seat": 1,
+                "action": "fold",
+                "round": 0,
+                "paid": 0
+              }
+            ],
+            "legal_actions": []
+          },
+          "net_return": -1.0
+        },
+        {
+          "view": {
+            "game": "leduc",
+            "seat": 1,
+            "opponent_label": "B",
+            "private_card": "J",
+            "public_card": "K",
+            "round": 1,
+            "pot": 18,
+            "contributions": [
+              11,
+              7
+            ],
+            "round_bets": [
+              8,
+              4
+            ],
+            "events": [
+              {
+                "seat": 0,
+                "action": "bet",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "seat": 1,
+                "action": "call",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "public_card": "K"
+              },
+              {
+                "seat": 0,
+                "action": "check",
+                "round": 1,
+                "paid": 0
+              },
+              {
+                "seat": 1,
+                "action": "bet",
+                "round": 1,
+                "paid": 4
+              },
+              {
+                "seat": 0,
+                "action": "raise",
+                "round": 1,
+                "paid": 8
+              },
+              {
+                "seat": 1,
+                "action": "fold",
+                "round": 1,
+                "paid": 0
+              }
+            ],
+            "legal_actions": []
+          },
+          "net_return": -7.0
+        },
+        {
+          "view": {
+            "game": "leduc",
+            "seat": 1,
+            "opponent_label": "B",
+            "private_card": "K",
+            "public_card": null,
+            "round": 0,
+            "pot": 4,
+            "contributions": [
+              3,
+              1
+            ],
+            "round_bets": [
+              2,
+              0
+            ],
+            "events": [
+              {
+                "seat": 0,
+                "action": "bet",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "seat": 1,
+                "action": "fold",
+                "round": 0,
+                "paid": 0
+              }
+            ],
+            "legal_actions": []
+          },
+          "net_return": -1.0
+        }
+      ]
+    },
+    {
+      "game": "leduc",
+      "opponent": "low_bluff",
+      "sequence": 1,
+      "seat": 0,
+      "checkpoint": 5,
+      "records": [
+        {
+          "view": {
+            "game": "leduc",
+            "seat": 0,
+            "opponent_label": "B",
+            "private_card": "K",
+            "public_card": "K",
+            "round": 1,
+            "pot": 10,
+            "contributions": [
+              5,
+              5
+            ],
+            "round_bets": [
+              0,
+              0
+            ],
+            "events": [
+              {
+                "seat": 0,
+                "action": "bet",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "seat": 1,
+                "action": "raise",
+                "round": 0,
+                "paid": 4
+              },
+              {
+                "seat": 0,
+                "action": "call",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "public_card": "K"
+              },
+              {
+                "seat": 0,
+                "action": "check",
+                "round": 1,
+                "paid": 0
+              },
+              {
+                "seat": 1,
+                "action": "check",
+                "round": 1,
+                "paid": 0
+              }
+            ],
+            "legal_actions": [],
+            "revealed_cards": [
+              "K",
+              "Q"
+            ]
+          },
+          "net_return": 5.0
+        },
+        {
+          "view": {
+            "game": "leduc",
+            "seat": 0,
+            "opponent_label": "B",
+            "private_card": "Q",
+            "public_card": null,
+            "round": 0,
+            "pot": 4,
+            "contributions": [
+              3,
+              1
+            ],
+            "round_bets": [
+              2,
+              0
+            ],
+            "events": [
+              {
+                "seat": 0,
+                "action": "bet",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "seat": 1,
+                "action": "fold",
+                "round": 0,
+                "paid": 0
+              }
+            ],
+            "legal_actions": []
+          },
+          "net_return": 1.0
+        },
+        {
+          "view": {
+            "game": "leduc",
+            "seat": 0,
+            "opponent_label": "B",
+            "private_card": "K",
+            "public_card": "K",
+            "round": 1,
+            "pot": 22,
+            "contributions": [
+              11,
+              11
+            ],
+            "round_bets": [
+              8,
+              8
+            ],
+            "events": [
+              {
+                "seat": 0,
+                "action": "bet",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "seat": 1,
+                "action": "call",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "public_card": "K"
+              },
+              {
+                "seat": 0,
+                "action": "bet",
+                "round": 1,
+                "paid": 4
+              },
+              {
+                "seat": 1,
+                "action": "raise",
+                "round": 1,
+                "paid": 8
+              },
+              {
+                "seat": 0,
+                "action": "call",
+                "round": 1,
+                "paid": 4
+              }
+            ],
+            "legal_actions": [],
+            "revealed_cards": [
+              "K",
+              "Q"
+            ]
+          },
+          "net_return": 11.0
+        },
+        {
+          "view": {
+            "game": "leduc",
+            "seat": 0,
+            "opponent_label": "B",
+            "private_card": "J",
+            "public_card": null,
+            "round": 0,
+            "pot": 4,
+            "contributions": [
+              3,
+              1
+            ],
+            "round_bets": [
+              2,
+              0
+            ],
+            "events": [
+              {
+                "seat": 0,
+                "action": "bet",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "seat": 1,
+                "action": "fold",
+                "round": 0,
+                "paid": 0
+              }
+            ],
+            "legal_actions": []
+          },
+          "net_return": 1.0
+        },
+        {
+          "view": {
+            "game": "leduc",
+            "seat": 0,
+            "opponent_label": "B",
+            "private_card": "J",
+            "public_card": null,
+            "round": 0,
+            "pot": 8,
+            "contributions": [
+              3,
+              5
+            ],
+            "round_bets": [
+              2,
+              4
+            ],
+            "events": [
+              {
+                "seat": 0,
+                "action": "bet",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "seat": 1,
+                "action": "raise",
+                "round": 0,
+                "paid": 4
+              },
+              {
+                "seat": 0,
+                "action": "fold",
+                "round": 0,
+                "paid": 0
+              }
+            ],
+            "legal_actions": []
+          },
+          "net_return": -3.0
+        }
+      ]
+    },
+    {
+      "game": "leduc",
+      "opponent": "low_bluff",
+      "sequence": 1,
+      "seat": 1,
+      "checkpoint": 5,
+      "records": [
+        {
+          "view": {
+            "game": "leduc",
+            "seat": 1,
+            "opponent_label": "B",
+            "private_card": "Q",
+            "public_card": "K",
+            "round": 1,
+            "pot": 14,
+            "contributions": [
+              7,
+              7
+            ],
+            "round_bets": [
+              4,
+              4
+            ],
+            "events": [
+              {
+                "seat": 0,
+                "action": "bet",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "seat": 1,
+                "action": "call",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "public_card": "K"
+              },
+              {
+                "seat": 0,
+                "action": "bet",
+                "round": 1,
+                "paid": 4
+              },
+              {
+                "seat": 1,
+                "action": "call",
+                "round": 1,
+                "paid": 4
+              }
+            ],
+            "legal_actions": [],
+            "revealed_cards": [
+              "K",
+              "Q"
+            ]
+          },
+          "net_return": -7.0
+        },
+        {
+          "view": {
+            "game": "leduc",
+            "seat": 1,
+            "opponent_label": "B",
+            "private_card": "J",
+            "public_card": "J",
+            "round": 1,
+            "pot": 14,
+            "contributions": [
+              5,
+              9
+            ],
+            "round_bets": [
+              0,
+              4
+            ],
+            "events": [
+              {
+                "seat": 0,
+                "action": "bet",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "seat": 1,
+                "action": "raise",
+                "round": 0,
+                "paid": 4
+              },
+              {
+                "seat": 0,
+                "action": "call",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "public_card": "J"
+              },
+              {
+                "seat": 0,
+                "action": "check",
+                "round": 1,
+                "paid": 0
+              },
+              {
+                "seat": 1,
+                "action": "bet",
+                "round": 1,
+                "paid": 4
+              },
+              {
+                "seat": 0,
+                "action": "fold",
+                "round": 1,
+                "paid": 0
+              }
+            ],
+            "legal_actions": []
+          },
+          "net_return": 5.0
+        },
+        {
+          "view": {
+            "game": "leduc",
+            "seat": 1,
+            "opponent_label": "B",
+            "private_card": "Q",
+            "public_card": null,
+            "round": 0,
+            "pot": 4,
+            "contributions": [
+              3,
+              1
+            ],
+            "round_bets": [
+              2,
+              0
+            ],
+            "events": [
+              {
+                "seat": 0,
+                "action": "bet",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "seat": 1,
+                "action": "fold",
+                "round": 0,
+                "paid": 0
+              }
+            ],
+            "legal_actions": []
+          },
+          "net_return": -1.0
+        },
+        {
+          "view": {
+            "game": "leduc",
+            "seat": 1,
+            "opponent_label": "B",
+            "private_card": "J",
+            "public_card": "Q",
+            "round": 1,
+            "pot": 10,
+            "contributions": [
+              5,
+              5
+            ],
+            "round_bets": [
+              4,
+              4
+            ],
+            "events": [
+              {
+                "seat": 0,
+                "action": "check",
+                "round": 0,
+                "paid": 0
+              },
+              {
+                "seat": 1,
+                "action": "check",
+                "round": 0,
+                "paid": 0
+              },
+              {
+                "public_card": "Q"
+              },
+              {
+                "seat": 0,
+                "action": "check",
+                "round": 1,
+                "paid": 0
+              },
+              {
+                "seat": 1,
+                "action": "bet",
+                "round": 1,
+                "paid": 4
+              },
+              {
+                "seat": 0,
+                "action": "call",
+                "round": 1,
+                "paid": 4
+              }
+            ],
+            "legal_actions": [],
+            "revealed_cards": [
+              "J",
+              "J"
+            ]
+          },
+          "net_return": 0.0
+        },
+        {
+          "view": {
+            "game": "leduc",
+            "seat": 1,
+            "opponent_label": "B",
+            "private_card": "J",
+            "public_card": "Q",
+            "round": 1,
+            "pot": 2,
+            "contributions": [
+              1,
+              1
+            ],
+            "round_bets": [
+              0,
+              0
+            ],
+            "events": [
+              {
+                "seat": 0,
+                "action": "check",
+                "round": 0,
+                "paid": 0
+              },
+              {
+                "seat": 1,
+                "action": "check",
+                "round": 0,
+                "paid": 0
+              },
+              {
+                "public_card": "Q"
+              },
+              {
+                "seat": 0,
+                "action": "check",
+                "round": 1,
+                "paid": 0
+              },
+              {
+                "seat": 1,
+                "action": "check",
+                "round": 1,
+                "paid": 0
+              }
+            ],
+            "legal_actions": [],
+            "revealed_cards": [
+              "J",
+              "J"
+            ]
+          },
+          "net_return": 0.0
+        }
+      ]
+    },
+    {
+      "game": "leduc",
+      "opponent": "low_bluff",
+      "sequence": 2,
+      "seat": 0,
+      "checkpoint": 5,
+      "records": [
+        {
+          "view": {
+            "game": "leduc",
+            "seat": 0,
+            "opponent_label": "B",
+            "private_card": "Q",
+            "public_card": "Q",
+            "round": 1,
+            "pot": 6,
+            "contributions": [
+              5,
+              1
+            ],
+            "round_bets": [
+              4,
+              0
+            ],
+            "events": [
+              {
+                "seat": 0,
+                "action": "check",
+                "round": 0,
+                "paid": 0
+              },
+              {
+                "seat": 1,
+                "action": "check",
+                "round": 0,
+                "paid": 0
+              },
+              {
+                "public_card": "Q"
+              },
+              {
+                "seat": 0,
+                "action": "bet",
+                "round": 1,
+                "paid": 4
+              },
+              {
+                "seat": 1,
+                "action": "fold",
+                "round": 1,
+                "paid": 0
+              }
+            ],
+            "legal_actions": []
+          },
+          "net_return": 1.0
+        },
+        {
+          "view": {
+            "game": "leduc",
+            "seat": 0,
+            "opponent_label": "B",
+            "private_card": "K",
+            "public_card": "Q",
+            "round": 1,
+            "pot": 10,
+            "contributions": [
+              5,
+              5
+            ],
+            "round_bets": [
+              0,
+              0
+            ],
+            "events": [
+              {
+                "seat": 0,
+                "action": "bet",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "seat": 1,
+                "action": "raise",
+                "round": 0,
+                "paid": 4
+              },
+              {
+                "seat": 0,
+                "action": "call",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "public_card": "Q"
+              },
+              {
+                "seat": 0,
+                "action": "check",
+                "round": 1,
+                "paid": 0
+              },
+              {
+                "seat": 1,
+                "action": "check",
+                "round": 1,
+                "paid": 0
+              }
+            ],
+            "legal_actions": [],
+            "revealed_cards": [
+              "K",
+              "J"
+            ]
+          },
+          "net_return": 5.0
+        },
+        {
+          "view": {
+            "game": "leduc",
+            "seat": 0,
+            "opponent_label": "B",
+            "private_card": "J",
+            "public_card": "K",
+            "round": 1,
+            "pot": 26,
+            "contributions": [
+              13,
+              13
+            ],
+            "round_bets": [
+              8,
+              8
+            ],
+            "events": [
+              {
+                "seat": 0,
+                "action": "bet",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "seat": 1,
+                "action": "raise",
+                "round": 0,
+                "paid": 4
+              },
+              {
+                "seat": 0,
+                "action": "call",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "public_card": "K"
+              },
+              {
+                "seat": 0,
+                "action": "check",
+                "round": 1,
+                "paid": 0
+              },
+              {
+                "seat": 1,
+                "action": "bet",
+                "round": 1,
+                "paid": 4
+              },
+              {
+                "seat": 0,
+                "action": "raise",
+                "round": 1,
+                "paid": 8
+              },
+              {
+                "seat": 1,
+                "action": "call",
+                "round": 1,
+                "paid": 4
+              }
+            ],
+            "legal_actions": [],
+            "revealed_cards": [
+              "J",
+              "K"
+            ]
+          },
+          "net_return": -13.0
+        },
+        {
+          "view": {
+            "game": "leduc",
+            "seat": 0,
+            "opponent_label": "B",
+            "private_card": "J",
+            "public_card": "Q",
+            "round": 1,
+            "pot": 22,
+            "contributions": [
+              9,
+              13
+            ],
+            "round_bets": [
+              4,
+              8
+            ],
+            "events": [
+              {
+                "seat": 0,
+                "action": "check",
+                "round": 0,
+                "paid": 0
+              },
+              {
+                "seat": 1,
+                "action": "bet",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "seat": 0,
+                "action": "raise",
+                "round": 0,
+                "paid": 4
+              },
+              {
+                "seat": 1,
+                "action": "call",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "public_card": "Q"
+              },
+              {
+                "seat": 0,
+                "action": "bet",
+                "round": 1,
+                "paid": 4
+              },
+              {
+                "seat": 1,
+                "action": "raise",
+                "round": 1,
+                "paid": 8
+              },
+              {
+                "seat": 0,
+                "action": "fold",
+                "round": 1,
+                "paid": 0
+              }
+            ],
+            "legal_actions": []
+          },
+          "net_return": -9.0
+        },
+        {
+          "view": {
+            "game": "leduc",
+            "seat": 0,
+            "opponent_label": "B",
+            "private_card": "K",
+            "public_card": "K",
+            "round": 1,
+            "pot": 2,
+            "contributions": [
+              1,
+              1
+            ],
+            "round_bets": [
+              0,
+              0
+            ],
+            "events": [
+              {
+                "seat": 0,
+                "action": "check",
+                "round": 0,
+                "paid": 0
+              },
+              {
+                "seat": 1,
+                "action": "check",
+                "round": 0,
+                "paid": 0
+              },
+              {
+                "public_card": "K"
+              },
+              {
+                "seat": 0,
+                "action": "check",
+                "round": 1,
+                "paid": 0
+              },
+              {
+                "seat": 1,
+                "action": "check",
+                "round": 1,
+                "paid": 0
+              }
+            ],
+            "legal_actions": [],
+            "revealed_cards": [
+              "K",
+              "J"
+            ]
+          },
+          "net_return": 1.0
+        }
+      ]
+    },
+    {
+      "game": "leduc",
+      "opponent": "low_bluff",
+      "sequence": 2,
+      "seat": 1,
+      "checkpoint": 5,
+      "records": [
+        {
+          "view": {
+            "game": "leduc",
+            "seat": 1,
+            "opponent_label": "B",
+            "private_card": "J",
+            "public_card": "Q",
+            "round": 1,
+            "pot": 18,
+            "contributions": [
+              11,
+              7
+            ],
+            "round_bets": [
+              8,
+              4
+            ],
+            "events": [
+              {
+                "seat": 0,
+                "action": "bet",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "seat": 1,
+                "action": "call",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "public_card": "Q"
+              },
+              {
+                "seat": 0,
+                "action": "check",
+                "round": 1,
+                "paid": 0
+              },
+              {
+                "seat": 1,
+                "action": "bet",
+                "round": 1,
+                "paid": 4
+              },
+              {
+                "seat": 0,
+                "action": "raise",
+                "round": 1,
+                "paid": 8
+              },
+              {
+                "seat": 1,
+                "action": "fold",
+                "round": 1,
+                "paid": 0
+              }
+            ],
+            "legal_actions": []
+          },
+          "net_return": -7.0
+        },
+        {
+          "view": {
+            "game": "leduc",
+            "seat": 1,
+            "opponent_label": "B",
+            "private_card": "J",
+            "public_card": "Q",
+            "round": 1,
+            "pot": 14,
+            "contributions": [
+              9,
+              5
+            ],
+            "round_bets": [
+              4,
+              0
+            ],
+            "events": [
+              {
+                "seat": 0,
+                "action": "check",
+                "round": 0,
+                "paid": 0
+              },
+              {
+                "seat": 1,
+                "action": "bet",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "seat": 0,
+                "action": "raise",
+                "round": 0,
+                "paid": 4
+              },
+              {
+                "seat": 1,
+                "action": "call",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "public_card": "Q"
+              },
+              {
+                "seat": 0,
+                "action": "bet",
+                "round": 1,
+                "paid": 4
+              },
+              {
+                "seat": 1,
+                "action": "fold",
+                "round": 1,
+                "paid": 0
+              }
+            ],
+            "legal_actions": []
+          },
+          "net_return": -5.0
+        },
+        {
+          "view": {
+            "game": "leduc",
+            "seat": 1,
+            "opponent_label": "B",
+            "private_card": "K",
+            "public_card": "K",
+            "round": 1,
+            "pot": 6,
+            "contributions": [
+              3,
+              3
+            ],
+            "round_bets": [
+              0,
+              0
+            ],
+            "events": [
+              {
+                "seat": 0,
+                "action": "check",
+                "round": 0,
+                "paid": 0
+              },
+              {
+                "seat": 1,
+                "action": "bet",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "seat": 0,
+                "action": "call",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "public_card": "K"
+              },
+              {
+                "seat": 0,
+                "action": "check",
+                "round": 1,
+                "paid": 0
+              },
+              {
+                "seat": 1,
+                "action": "check",
+                "round": 1,
+                "paid": 0
+              }
+            ],
+            "legal_actions": [],
+            "revealed_cards": [
+              "J",
+              "K"
+            ]
+          },
+          "net_return": 3.0
+        },
+        {
+          "view": {
+            "game": "leduc",
+            "seat": 1,
+            "opponent_label": "B",
+            "private_card": "K",
+            "public_card": "Q",
+            "round": 1,
+            "pot": 2,
+            "contributions": [
+              1,
+              1
+            ],
+            "round_bets": [
+              0,
+              0
+            ],
+            "events": [
+              {
+                "seat": 0,
+                "action": "check",
+                "round": 0,
+                "paid": 0
+              },
+              {
+                "seat": 1,
+                "action": "check",
+                "round": 0,
+                "paid": 0
+              },
+              {
+                "public_card": "Q"
+              },
+              {
+                "seat": 0,
+                "action": "check",
+                "round": 1,
+                "paid": 0
+              },
+              {
+                "seat": 1,
+                "action": "check",
+                "round": 1,
+                "paid": 0
+              }
+            ],
+            "legal_actions": [],
+            "revealed_cards": [
+              "J",
+              "K"
+            ]
+          },
+          "net_return": 1.0
+        },
+        {
+          "view": {
+            "game": "leduc",
+            "seat": 1,
+            "opponent_label": "B",
+            "private_card": "J",
+            "public_card": "K",
+            "round": 1,
+            "pot": 22,
+            "contributions": [
+              11,
+              11
+            ],
+            "round_bets": [
+              8,
+              8
+            ],
+            "events": [
+              {
+                "seat": 0,
+                "action": "bet",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "seat": 1,
+                "action": "call",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "public_card": "K"
+              },
+              {
+                "seat": 0,
+                "action": "bet",
+                "round": 1,
+                "paid": 4
+              },
+              {
+                "seat": 1,
+                "action": "raise",
+                "round": 1,
+                "paid": 8
+              },
+              {
+                "seat": 0,
+                "action": "call",
+                "round": 1,
+                "paid": 4
+              }
+            ],
+            "legal_actions": [],
+            "revealed_cards": [
+              "K",
+              "J"
+            ]
+          },
+          "net_return": -11.0
+        }
+      ]
+    },
+    {
+      "game": "leduc",
+      "opponent": "high_bluff",
+      "sequence": 0,
+      "seat": 0,
+      "checkpoint": 5,
+      "records": [
+        {
+          "view": {
+            "game": "leduc",
+            "seat": 0,
+            "opponent_label": "B",
+            "private_card": "J",
+            "public_card": null,
+            "round": 0,
+            "pot": 8,
+            "contributions": [
+              3,
+              5
+            ],
+            "round_bets": [
+              2,
+              4
+            ],
+            "events": [
+              {
+                "seat": 0,
+                "action": "bet",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "seat": 1,
+                "action": "raise",
+                "round": 0,
+                "paid": 4
+              },
+              {
+                "seat": 0,
+                "action": "fold",
+                "round": 0,
+                "paid": 0
+              }
+            ],
+            "legal_actions": []
+          },
+          "net_return": -3.0
+        },
+        {
+          "view": {
+            "game": "leduc",
+            "seat": 0,
+            "opponent_label": "B",
+            "private_card": "Q",
+            "public_card": "K",
+            "round": 1,
+            "pot": 2,
+            "contributions": [
+              1,
+              1
+            ],
+            "round_bets": [
+              0,
+              0
+            ],
+            "events": [
+              {
+                "seat": 0,
+                "action": "check",
+                "round": 0,
+                "paid": 0
+              },
+              {
+                "seat": 1,
+                "action": "check",
+                "round": 0,
+                "paid": 0
+              },
+              {
+                "public_card": "K"
+              },
+              {
+                "seat": 0,
+                "action": "check",
+                "round": 1,
+                "paid": 0
+              },
+              {
+                "seat": 1,
+                "action": "check",
+                "round": 1,
+                "paid": 0
+              }
+            ],
+            "legal_actions": [],
+            "revealed_cards": [
+              "Q",
+              "J"
+            ]
+          },
+          "net_return": 1.0
+        },
+        {
+          "view": {
+            "game": "leduc",
+            "seat": 0,
+            "opponent_label": "B",
+            "private_card": "J",
+            "public_card": "J",
+            "round": 1,
+            "pot": 22,
+            "contributions": [
+              9,
+              13
+            ],
+            "round_bets": [
+              4,
+              8
+            ],
+            "events": [
+              {
+                "seat": 0,
+                "action": "check",
+                "round": 0,
+                "paid": 0
+              },
+              {
+                "seat": 1,
+                "action": "bet",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "seat": 0,
+                "action": "raise",
+                "round": 0,
+                "paid": 4
+              },
+              {
+                "seat": 1,
+                "action": "call",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "public_card": "J"
+              },
+              {
+                "seat": 0,
+                "action": "bet",
+                "round": 1,
+                "paid": 4
+              },
+              {
+                "seat": 1,
+                "action": "raise",
+                "round": 1,
+                "paid": 8
+              },
+              {
+                "seat": 0,
+                "action": "fold",
+                "round": 1,
+                "paid": 0
+              }
+            ],
+            "legal_actions": []
+          },
+          "net_return": -9.0
+        },
+        {
+          "view": {
+            "game": "leduc",
+            "seat": 0,
+            "opponent_label": "B",
+            "private_card": "Q",
+            "public_card": "J",
+            "round": 1,
+            "pot": 14,
+            "contributions": [
+              7,
+              7
+            ],
+            "round_bets": [
+              4,
+              4
+            ],
+            "events": [
+              {
+                "seat": 0,
+                "action": "bet",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "seat": 1,
+                "action": "call",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "public_card": "J"
+              },
+              {
+                "seat": 0,
+                "action": "check",
+                "round": 1,
+                "paid": 0
+              },
+              {
+                "seat": 1,
+                "action": "bet",
+                "round": 1,
+                "paid": 4
+              },
+              {
+                "seat": 0,
+                "action": "call",
+                "round": 1,
+                "paid": 4
+              }
+            ],
+            "legal_actions": [],
+            "revealed_cards": [
+              "Q",
+              "J"
+            ]
+          },
+          "net_return": -7.0
+        },
+        {
+          "view": {
+            "game": "leduc",
+            "seat": 0,
+            "opponent_label": "B",
+            "private_card": "Q",
+            "public_card": null,
+            "round": 0,
+            "pot": 8,
+            "contributions": [
+              3,
+              5
+            ],
+            "round_bets": [
+              2,
+              4
+            ],
+            "events": [
+              {
+                "seat": 0,
+                "action": "bet",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "seat": 1,
+                "action": "raise",
+                "round": 0,
+                "paid": 4
+              },
+              {
+                "seat": 0,
+                "action": "fold",
+                "round": 0,
+                "paid": 0
+              }
+            ],
+            "legal_actions": []
+          },
+          "net_return": -3.0
+        }
+      ]
+    },
+    {
+      "game": "leduc",
+      "opponent": "high_bluff",
+      "sequence": 0,
+      "seat": 1,
+      "checkpoint": 5,
+      "records": [
+        {
+          "view": {
+            "game": "leduc",
+            "seat": 1,
+            "opponent_label": "B",
+            "private_card": "J",
+            "public_card": "K",
+            "round": 1,
+            "pot": 14,
+            "contributions": [
+              7,
+              7
+            ],
+            "round_bets": [
+              4,
+              4
+            ],
+            "events": [
+              {
+                "seat": 0,
+                "action": "bet",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "seat": 1,
+                "action": "call",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "public_card": "K"
+              },
+              {
+                "seat": 0,
+                "action": "bet",
+                "round": 1,
+                "paid": 4
+              },
+              {
+                "seat": 1,
+                "action": "call",
+                "round": 1,
+                "paid": 4
+              }
+            ],
+            "legal_actions": [],
+            "revealed_cards": [
+              "J",
+              "J"
+            ]
+          },
+          "net_return": 0.0
+        },
+        {
+          "view": {
+            "game": "leduc",
+            "seat": 1,
+            "opponent_label": "B",
+            "private_card": "J",
+            "public_card": "K",
+            "round": 1,
+            "pot": 10,
+            "contributions": [
+              7,
+              3
+            ],
+            "round_bets": [
+              4,
+              0
+            ],
+            "events": [
+              {
+                "seat": 0,
+                "action": "bet",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "seat": 1,
+                "action": "call",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "public_card": "K"
+              },
+              {
+                "seat": 0,
+                "action": "bet",
+                "round": 1,
+                "paid": 4
+              },
+              {
+                "seat": 1,
+                "action": "fold",
+                "round": 1,
+                "paid": 0
+              }
+            ],
+            "legal_actions": []
+          },
+          "net_return": -3.0
+        },
+        {
+          "view": {
+            "game": "leduc",
+            "seat": 1,
+            "opponent_label": "B",
+            "private_card": "Q",
+            "public_card": null,
+            "round": 0,
+            "pot": 4,
+            "contributions": [
+              3,
+              1
+            ],
+            "round_bets": [
+              2,
+              0
+            ],
+            "events": [
+              {
+                "seat": 0,
+                "action": "bet",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "seat": 1,
+                "action": "fold",
+                "round": 0,
+                "paid": 0
+              }
+            ],
+            "legal_actions": []
+          },
+          "net_return": -1.0
+        },
+        {
+          "view": {
+            "game": "leduc",
+            "seat": 1,
+            "opponent_label": "B",
+            "private_card": "J",
+            "public_card": "J",
+            "round": 1,
+            "pot": 10,
+            "contributions": [
+              7,
+              3
+            ],
+            "round_bets": [
+              4,
+              0
+            ],
+            "events": [
+              {
+                "seat": 0,
+                "action": "bet",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "seat": 1,
+                "action": "call",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "public_card": "J"
+              },
+              {
+                "seat": 0,
+                "action": "bet",
+                "round": 1,
+                "paid": 4
+              },
+              {
+                "seat": 1,
+                "action": "fold",
+                "round": 1,
+                "paid": 0
+              }
+            ],
+            "legal_actions": []
+          },
+          "net_return": -3.0
+        },
+        {
+          "view": {
+            "game": "leduc",
+            "seat": 1,
+            "opponent_label": "B",
+            "private_card": "K",
+            "public_card": "Q",
+            "round": 1,
+            "pot": 10,
+            "contributions": [
+              5,
+              5
+            ],
+            "round_bets": [
+              0,
+              0
+            ],
+            "events": [
+              {
+                "seat": 0,
+                "action": "bet",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "seat": 1,
+                "action": "raise",
+                "round": 0,
+                "paid": 4
+              },
+              {
+                "seat": 0,
+                "action": "call",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "public_card": "Q"
+              },
+              {
+                "seat": 0,
+                "action": "check",
+                "round": 1,
+                "paid": 0
+              },
+              {
+                "seat": 1,
+                "action": "check",
+                "round": 1,
+                "paid": 0
+              }
+            ],
+            "legal_actions": [],
+            "revealed_cards": [
+              "Q",
+              "K"
+            ]
+          },
+          "net_return": -5.0
+        }
+      ]
+    },
+    {
+      "game": "leduc",
+      "opponent": "high_bluff",
+      "sequence": 1,
+      "seat": 0,
+      "checkpoint": 5,
+      "records": [
+        {
+          "view": {
+            "game": "leduc",
+            "seat": 0,
+            "opponent_label": "B",
+            "private_card": "J",
+            "public_card": null,
+            "round": 0,
+            "pot": 4,
+            "contributions": [
+              1,
+              3
+            ],
+            "round_bets": [
+              0,
+              2
+            ],
+            "events": [
+              {
+                "seat": 0,
+                "action": "check",
+                "round": 0,
+                "paid": 0
+              },
+              {
+                "seat": 1,
+                "action": "bet",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "seat": 0,
+                "action": "fold",
+                "round": 0,
+                "paid": 0
+              }
+            ],
+            "legal_actions": []
+          },
+          "net_return": -1.0
+        },
+        {
+          "view": {
+            "game": "leduc",
+            "seat": 0,
+            "opponent_label": "B",
+            "private_card": "Q",
+            "public_card": "J",
+            "round": 1,
+            "pot": 22,
+            "contributions": [
+              9,
+              13
+            ],
+            "round_bets": [
+              4,
+              8
+            ],
+            "events": [
+              {
+                "seat": 0,
+                "action": "bet",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "seat": 1,
+                "action": "raise",
+                "round": 0,
+                "paid": 4
+              },
+              {
+                "seat": 0,
+                "action": "call",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "public_card": "J"
+              },
+              {
+                "seat": 0,
+                "action": "bet",
+                "round": 1,
+                "paid": 4
+              },
+              {
+                "seat": 1,
+                "action": "raise",
+                "round": 1,
+                "paid": 8
+              },
+              {
+                "seat": 0,
+                "action": "fold",
+                "round": 1,
+                "paid": 0
+              }
+            ],
+            "legal_actions": []
+          },
+          "net_return": -9.0
+        },
+        {
+          "view": {
+            "game": "leduc",
+            "seat": 0,
+            "opponent_label": "B",
+            "private_card": "J",
+            "public_card": "Q",
+            "round": 1,
+            "pot": 18,
+            "contributions": [
+              9,
+              9
+            ],
+            "round_bets": [
+              8,
+              8
+            ],
+            "events": [
+              {
+                "seat": 0,
+                "action": "check",
+                "round": 0,
+                "paid": 0
+              },
+              {
+                "seat": 1,
+                "action": "check",
+                "round": 0,
+                "paid": 0
+              },
+              {
+                "public_card": "Q"
+              },
+              {
+                "seat": 0,
+                "action": "bet",
+                "round": 1,
+                "paid": 4
+              },
+              {
+                "seat": 1,
+                "action": "raise",
+                "round": 1,
+                "paid": 8
+              },
+              {
+                "seat": 0,
+                "action": "call",
+                "round": 1,
+                "paid": 4
+              }
+            ],
+            "legal_actions": [],
+            "revealed_cards": [
+              "J",
+              "K"
+            ]
+          },
+          "net_return": -9.0
+        },
+        {
+          "view": {
+            "game": "leduc",
+            "seat": 0,
+            "opponent_label": "B",
+            "private_card": "Q",
+            "public_card": null,
+            "round": 0,
+            "pot": 8,
+            "contributions": [
+              3,
+              5
+            ],
+            "round_bets": [
+              2,
+              4
+            ],
+            "events": [
+              {
+                "seat": 0,
+                "action": "bet",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "seat": 1,
+                "action": "raise",
+                "round": 0,
+                "paid": 4
+              },
+              {
+                "seat": 0,
+                "action": "fold",
+                "round": 0,
+                "paid": 0
+              }
+            ],
+            "legal_actions": []
+          },
+          "net_return": -3.0
+        },
+        {
+          "view": {
+            "game": "leduc",
+            "seat": 0,
+            "opponent_label": "B",
+            "private_card": "Q",
+            "public_card": null,
+            "round": 0,
+            "pot": 4,
+            "contributions": [
+              3,
+              1
+            ],
+            "round_bets": [
+              2,
+              0
+            ],
+            "events": [
+              {
+                "seat": 0,
+                "action": "bet",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "seat": 1,
+                "action": "fold",
+                "round": 0,
+                "paid": 0
+              }
+            ],
+            "legal_actions": []
+          },
+          "net_return": 1.0
+        }
+      ]
+    },
+    {
+      "game": "leduc",
+      "opponent": "high_bluff",
+      "sequence": 1,
+      "seat": 1,
+      "checkpoint": 5,
+      "records": [
+        {
+          "view": {
+            "game": "leduc",
+            "seat": 1,
+            "opponent_label": "B",
+            "private_card": "K",
+            "public_card": null,
+            "round": 0,
+            "pot": 4,
+            "contributions": [
+              3,
+              1
+            ],
+            "round_bets": [
+              2,
+              0
+            ],
+            "events": [
+              {
+                "seat": 0,
+                "action": "bet",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "seat": 1,
+                "action": "fold",
+                "round": 0,
+                "paid": 0
+              }
+            ],
+            "legal_actions": []
+          },
+          "net_return": -1.0
+        },
+        {
+          "view": {
+            "game": "leduc",
+            "seat": 1,
+            "opponent_label": "B",
+            "private_card": "K",
+            "public_card": "J",
+            "round": 1,
+            "pot": 10,
+            "contributions": [
+              7,
+              3
+            ],
+            "round_bets": [
+              4,
+              0
+            ],
+            "events": [
+              {
+                "seat": 0,
+                "action": "bet",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "seat": 1,
+                "action": "call",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "public_card": "J"
+              },
+              {
+                "seat": 0,
+                "action": "bet",
+                "round": 1,
+                "paid": 4
+              },
+              {
+                "seat": 1,
+                "action": "fold",
+                "round": 1,
+                "paid": 0
+              }
+            ],
+            "legal_actions": []
+          },
+          "net_return": -3.0
+        },
+        {
+          "view": {
+            "game": "leduc",
+            "seat": 1,
+            "opponent_label": "B",
+            "private_card": "K",
+            "public_card": "Q",
+            "round": 1,
+            "pot": 18,
+            "contributions": [
+              7,
+              11
+            ],
+            "round_bets": [
+              4,
+              8
+            ],
+            "events": [
+              {
+                "seat": 0,
+                "action": "bet",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "seat": 1,
+                "action": "call",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "public_card": "Q"
+              },
+              {
+                "seat": 0,
+                "action": "bet",
+                "round": 1,
+                "paid": 4
+              },
+              {
+                "seat": 1,
+                "action": "raise",
+                "round": 1,
+                "paid": 8
+              },
+              {
+                "seat": 0,
+                "action": "fold",
+                "round": 1,
+                "paid": 0
+              }
+            ],
+            "legal_actions": []
+          },
+          "net_return": 7.0
+        },
+        {
+          "view": {
+            "game": "leduc",
+            "seat": 1,
+            "opponent_label": "B",
+            "private_card": "Q",
+            "public_card": null,
+            "round": 0,
+            "pot": 8,
+            "contributions": [
+              3,
+              5
+            ],
+            "round_bets": [
+              2,
+              4
+            ],
+            "events": [
+              {
+                "seat": 0,
+                "action": "bet",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "seat": 1,
+                "action": "raise",
+                "round": 0,
+                "paid": 4
+              },
+              {
+                "seat": 0,
+                "action": "fold",
+                "round": 0,
+                "paid": 0
+              }
+            ],
+            "legal_actions": []
+          },
+          "net_return": 3.0
+        },
+        {
+          "view": {
+            "game": "leduc",
+            "seat": 1,
+            "opponent_label": "B",
+            "private_card": "Q",
+            "public_card": "J",
+            "round": 1,
+            "pot": 2,
+            "contributions": [
+              1,
+              1
+            ],
+            "round_bets": [
+              0,
+              0
+            ],
+            "events": [
+              {
+                "seat": 0,
+                "action": "check",
+                "round": 0,
+                "paid": 0
+              },
+              {
+                "seat": 1,
+                "action": "check",
+                "round": 0,
+                "paid": 0
+              },
+              {
+                "public_card": "J"
+              },
+              {
+                "seat": 0,
+                "action": "check",
+                "round": 1,
+                "paid": 0
+              },
+              {
+                "seat": 1,
+                "action": "check",
+                "round": 1,
+                "paid": 0
+              }
+            ],
+            "legal_actions": [],
+            "revealed_cards": [
+              "Q",
+              "Q"
+            ]
+          },
+          "net_return": 0.0
+        }
+      ]
+    },
+    {
+      "game": "leduc",
+      "opponent": "high_bluff",
+      "sequence": 2,
+      "seat": 0,
+      "checkpoint": 5,
+      "records": [
+        {
+          "view": {
+            "game": "leduc",
+            "seat": 0,
+            "opponent_label": "B",
+            "private_card": "Q",
+            "public_card": null,
+            "round": 0,
+            "pot": 4,
+            "contributions": [
+              3,
+              1
+            ],
+            "round_bets": [
+              2,
+              0
+            ],
+            "events": [
+              {
+                "seat": 0,
+                "action": "bet",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "seat": 1,
+                "action": "fold",
+                "round": 0,
+                "paid": 0
+              }
+            ],
+            "legal_actions": []
+          },
+          "net_return": 1.0
+        },
+        {
+          "view": {
+            "game": "leduc",
+            "seat": 0,
+            "opponent_label": "B",
+            "private_card": "J",
+            "public_card": null,
+            "round": 0,
+            "pot": 8,
+            "contributions": [
+              5,
+              3
+            ],
+            "round_bets": [
+              4,
+              2
+            ],
+            "events": [
+              {
+                "seat": 0,
+                "action": "check",
+                "round": 0,
+                "paid": 0
+              },
+              {
+                "seat": 1,
+                "action": "bet",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "seat": 0,
+                "action": "raise",
+                "round": 0,
+                "paid": 4
+              },
+              {
+                "seat": 1,
+                "action": "fold",
+                "round": 0,
+                "paid": 0
+              }
+            ],
+            "legal_actions": []
+          },
+          "net_return": 3.0
+        },
+        {
+          "view": {
+            "game": "leduc",
+            "seat": 0,
+            "opponent_label": "B",
+            "private_card": "K",
+            "public_card": "K",
+            "round": 1,
+            "pot": 22,
+            "contributions": [
+              11,
+              11
+            ],
+            "round_bets": [
+              8,
+              8
+            ],
+            "events": [
+              {
+                "seat": 0,
+                "action": "check",
+                "round": 0,
+                "paid": 0
+              },
+              {
+                "seat": 1,
+                "action": "bet",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "seat": 0,
+                "action": "call",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "public_card": "K"
+              },
+              {
+                "seat": 0,
+                "action": "bet",
+                "round": 1,
+                "paid": 4
+              },
+              {
+                "seat": 1,
+                "action": "raise",
+                "round": 1,
+                "paid": 8
+              },
+              {
+                "seat": 0,
+                "action": "call",
+                "round": 1,
+                "paid": 4
+              }
+            ],
+            "legal_actions": [],
+            "revealed_cards": [
+              "K",
+              "Q"
+            ]
+          },
+          "net_return": 11.0
+        },
+        {
+          "view": {
+            "game": "leduc",
+            "seat": 0,
+            "opponent_label": "B",
+            "private_card": "Q",
+            "public_card": "J",
+            "round": 1,
+            "pot": 18,
+            "contributions": [
+              9,
+              9
+            ],
+            "round_bets": [
+              8,
+              8
+            ],
+            "events": [
+              {
+                "seat": 0,
+                "action": "check",
+                "round": 0,
+                "paid": 0
+              },
+              {
+                "seat": 1,
+                "action": "check",
+                "round": 0,
+                "paid": 0
+              },
+              {
+                "public_card": "J"
+              },
+              {
+                "seat": 0,
+                "action": "bet",
+                "round": 1,
+                "paid": 4
+              },
+              {
+                "seat": 1,
+                "action": "raise",
+                "round": 1,
+                "paid": 8
+              },
+              {
+                "seat": 0,
+                "action": "call",
+                "round": 1,
+                "paid": 4
+              }
+            ],
+            "legal_actions": [],
+            "revealed_cards": [
+              "Q",
+              "K"
+            ]
+          },
+          "net_return": -9.0
+        },
+        {
+          "view": {
+            "game": "leduc",
+            "seat": 0,
+            "opponent_label": "B",
+            "private_card": "K",
+            "public_card": "Q",
+            "round": 1,
+            "pot": 18,
+            "contributions": [
+              9,
+              9
+            ],
+            "round_bets": [
+              4,
+              4
+            ],
+            "events": [
+              {
+                "seat": 0,
+                "action": "bet",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "seat": 1,
+                "action": "raise",
+                "round": 0,
+                "paid": 4
+              },
+              {
+                "seat": 0,
+                "action": "call",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "public_card": "Q"
+              },
+              {
+                "seat": 0,
+                "action": "bet",
+                "round": 1,
+                "paid": 4
+              },
+              {
+                "seat": 1,
+                "action": "call",
+                "round": 1,
+                "paid": 4
+              }
+            ],
+            "legal_actions": [],
+            "revealed_cards": [
+              "K",
+              "K"
+            ]
+          },
+          "net_return": 0.0
+        }
+      ]
+    },
+    {
+      "game": "leduc",
+      "opponent": "high_bluff",
+      "sequence": 2,
+      "seat": 1,
+      "checkpoint": 5,
+      "records": [
+        {
+          "view": {
+            "game": "leduc",
+            "seat": 1,
+            "opponent_label": "B",
+            "private_card": "J",
+            "public_card": "J",
+            "round": 1,
+            "pot": 10,
+            "contributions": [
+              7,
+              3
+            ],
+            "round_bets": [
+              4,
+              0
+            ],
+            "events": [
+              {
+                "seat": 0,
+                "action": "bet",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "seat": 1,
+                "action": "call",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "public_card": "J"
+              },
+              {
+                "seat": 0,
+                "action": "bet",
+                "round": 1,
+                "paid": 4
+              },
+              {
+                "seat": 1,
+                "action": "fold",
+                "round": 1,
+                "paid": 0
+              }
+            ],
+            "legal_actions": []
+          },
+          "net_return": -3.0
+        },
+        {
+          "view": {
+            "game": "leduc",
+            "seat": 1,
+            "opponent_label": "B",
+            "private_card": "Q",
+            "public_card": "K",
+            "round": 1,
+            "pot": 18,
+            "contributions": [
+              9,
+              9
+            ],
+            "round_bets": [
+              8,
+              8
+            ],
+            "events": [
+              {
+                "seat": 0,
+                "action": "check",
+                "round": 0,
+                "paid": 0
+              },
+              {
+                "seat": 1,
+                "action": "check",
+                "round": 0,
+                "paid": 0
+              },
+              {
+                "public_card": "K"
+              },
+              {
+                "seat": 0,
+                "action": "bet",
+                "round": 1,
+                "paid": 4
+              },
+              {
+                "seat": 1,
+                "action": "raise",
+                "round": 1,
+                "paid": 8
+              },
+              {
+                "seat": 0,
+                "action": "call",
+                "round": 1,
+                "paid": 4
+              }
+            ],
+            "legal_actions": [],
+            "revealed_cards": [
+              "J",
+              "Q"
+            ]
+          },
+          "net_return": 9.0
+        },
+        {
+          "view": {
+            "game": "leduc",
+            "seat": 1,
+            "opponent_label": "B",
+            "private_card": "Q",
+            "public_card": "K",
+            "round": 1,
+            "pot": 10,
+            "contributions": [
+              5,
+              5
+            ],
+            "round_bets": [
+              0,
+              0
+            ],
+            "events": [
+              {
+                "seat": 0,
+                "action": "check",
+                "round": 0,
+                "paid": 0
+              },
+              {
+                "seat": 1,
+                "action": "bet",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "seat": 0,
+                "action": "raise",
+                "round": 0,
+                "paid": 4
+              },
+              {
+                "seat": 1,
+                "action": "call",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "public_card": "K"
+              },
+              {
+                "seat": 0,
+                "action": "check",
+                "round": 1,
+                "paid": 0
+              },
+              {
+                "seat": 1,
+                "action": "check",
+                "round": 1,
+                "paid": 0
+              }
+            ],
+            "legal_actions": [],
+            "revealed_cards": [
+              "K",
+              "Q"
+            ]
+          },
+          "net_return": -5.0
+        },
+        {
+          "view": {
+            "game": "leduc",
+            "seat": 1,
+            "opponent_label": "B",
+            "private_card": "K",
+            "public_card": "J",
+            "round": 1,
+            "pot": 6,
+            "contributions": [
+              5,
+              1
+            ],
+            "round_bets": [
+              4,
+              0
+            ],
+            "events": [
+              {
+                "seat": 0,
+                "action": "check",
+                "round": 0,
+                "paid": 0
+              },
+              {
+                "seat": 1,
+                "action": "check",
+                "round": 0,
+                "paid": 0
+              },
+              {
+                "public_card": "J"
+              },
+              {
+                "seat": 0,
+                "action": "bet",
+                "round": 1,
+                "paid": 4
+              },
+              {
+                "seat": 1,
+                "action": "fold",
+                "round": 1,
+                "paid": 0
+              }
+            ],
+            "legal_actions": []
+          },
+          "net_return": -1.0
+        },
+        {
+          "view": {
+            "game": "leduc",
+            "seat": 1,
+            "opponent_label": "B",
+            "private_card": "K",
+            "public_card": "Q",
+            "round": 1,
+            "pot": 14,
+            "contributions": [
+              9,
+              5
+            ],
+            "round_bets": [
+              4,
+              0
+            ],
+            "events": [
+              {
+                "seat": 0,
+                "action": "bet",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "seat": 1,
+                "action": "raise",
+                "round": 0,
+                "paid": 4
+              },
+              {
+                "seat": 0,
+                "action": "call",
+                "round": 0,
+                "paid": 2
+              },
+              {
+                "public_card": "Q"
+              },
+              {
+                "seat": 0,
+                "action": "bet",
+                "round": 1,
+                "paid": 4
+              },
+              {
+                "seat": 1,
+                "action": "fold",
+                "round": 1,
+                "paid": 0
+              }
+            ],
+            "legal_actions": []
+          },
+          "net_return": -5.0
+        }
+      ]
+    },
+    {
+      "game": "liars_dice",
+      "opponent": "low_bluff",
+      "sequence": 0,
+      "seat": 0,
+      "checkpoint": 5,
+      "records": [
+        {
+          "view": {
+            "game": "liars_dice",
+            "seat": 0,
+            "opponent_label": "B",
+            "private_dice": [
+              1,
+              1
+            ],
+            "dice_per_player": 2,
+            "faces": 3,
+            "wild_face": 3,
+            "events": [
+              {
+                "seat": 0,
+                "action": "bid:3:1"
+              },
+              {
+                "seat": 1,
+                "action": "challenge"
+              }
+            ],
+            "last_bid": "bid:3:1",
+            "legal_actions": [],
+            "revealed_dice": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                3
+              ]
+            ]
+          },
+          "net_return": 1.0
+        },
+        {
+          "view": {
+            "game": "liars_dice",
+            "seat": 0,
+            "opponent_label": "B",
+            "private_dice": [
+              1,
+              3
+            ],
+            "dice_per_player": 2,
+            "faces": 3,
+            "wild_face": 3,
+            "events": [
+              {
+                "seat": 0,
+                "action": "bid:3:2"
+              },
+              {
+                "seat": 1,
+                "action": "challenge"
+              }
+            ],
+            "last_bid": "bid:3:2",
+            "legal_actions": [],
+            "revealed_dice": [
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          "net_return": -1.0
+        },
+        {
+          "view": {
+            "game": "liars_dice",
+            "seat": 0,
+            "opponent_label": "B",
+            "private_dice": [
+              1,
+              2
+            ],
+            "dice_per_player": 2,
+            "faces": 3,
+            "wild_face": 3,
+            "events": [
+              {
+                "seat": 0,
+                "action": "bid:4:1"
+              },
+              {
+                "seat": 1,
+                "action": "challenge"
+              }
+            ],
+            "last_bid": "bid:4:1",
+            "legal_actions": [],
+            "revealed_dice": [
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                3
+              ]
+            ]
+          },
+          "net_return": -1.0
+        },
+        {
+          "view": {
+            "game": "liars_dice",
+            "seat": 0,
+            "opponent_label": "B",
+            "private_dice": [
+              2,
+              3
+            ],
+            "dice_per_player": 2,
+            "faces": 3,
+            "wild_face": 3,
+            "events": [
+              {
+                "seat": 0,
+                "action": "bid:4:1"
+              },
+              {
+                "seat": 1,
+                "action": "challenge"
+              }
+            ],
+            "last_bid": "bid:4:1",
+            "legal_actions": [],
+            "revealed_dice": [
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                3
+              ]
+            ]
+          },
+          "net_return": -1.0
+        },
+        {
+          "view": {
+            "game": "liars_dice",
+            "seat": 0,
+            "opponent_label": "B",
+            "private_dice": [
+              1,
+              1
+            ],
+            "dice_per_player": 2,
+            "faces": 3,
+            "wild_face": 3,
+            "events": [
+              {
+                "seat": 0,
+                "action": "bid:4:2"
+              },
+              {
+                "seat": 1,
+                "action": "challenge"
+              }
+            ],
+            "last_bid": "bid:4:2",
+            "legal_actions": [],
+            "revealed_dice": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                3
+              ]
+            ]
+          },
+          "net_return": -1.0
+        }
+      ]
+    },
+    {
+      "game": "liars_dice",
+      "opponent": "low_bluff",
+      "sequence": 0,
+      "seat": 1,
+      "checkpoint": 5,
+      "records": [
+        {
+          "view": {
+            "game": "liars_dice",
+            "seat": 1,
+            "opponent_label": "B",
+            "private_dice": [
+              2,
+              3
+            ],
+            "dice_per_player": 2,
+            "faces": 3,
+            "wild_face": 3,
+            "events": [
+              {
+                "seat": 0,
+                "action": "bid:2:1"
+              },
+              {
+                "seat": 1,
+                "action": "bid:4:3"
+              },
+              {
+                "seat": 0,
+                "action": "challenge"
+              }
+            ],
+            "last_bid": "bid:4:3",
+            "legal_actions": [],
+            "revealed_dice": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                3
+              ]
+            ]
+          },
+          "net_return": -1.0
+        },
+        {
+          "view": {
+            "game": "liars_dice",
+            "seat": 1,
+            "opponent_label": "B",
+            "private_dice": [
+              1,
+              2
+            ],
+            "dice_per_player": 2,
+            "faces": 3,
+            "wild_face": 3,
+            "events": [
+              {
+                "seat": 0,
+                "action": "bid:2:3"
+              },
+              {
+                "seat": 1,
+                "action": "bid:4:1"
+              },
+              {
+                "seat": 0,
+                "action": "bid:4:2"
+              },
+              {
+                "seat": 1,
+                "action": "bid:4:3"
+              },
+              {
+                "seat": 0,
+                "action": "challenge"
+              }
+            ],
+            "last_bid": "bid:4:3",
+            "legal_actions": [],
+            "revealed_dice": [
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          "net_return": -1.0
+        },
+        {
+          "view": {
+            "game": "liars_dice",
+            "seat": 1,
+            "opponent_label": "B",
+            "private_dice": [
+              2,
+              3
+            ],
+            "dice_per_player": 2,
+            "faces": 3,
+            "wild_face": 3,
+            "events": [
+              {
+                "seat": 0,
+                "action": "bid:1:3"
+              },
+              {
+                "seat": 1,
+                "action": "bid:4:1"
+              },
+              {
+                "seat": 0,
+                "action": "challenge"
+              }
+            ],
+            "last_bid": "bid:4:1",
+            "legal_actions": [],
+            "revealed_dice": [
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                3
+              ]
+            ]
+          },
+          "net_return": -1.0
+        },
+        {
+          "view": {
+            "game": "liars_dice",
+            "seat": 1,
+            "opponent_label": "B",
+            "private_dice": [
+              2,
+              3
+            ],
+            "dice_per_player": 2,
+            "faces": 3,
+            "wild_face": 3,
+            "events": [
+              {
+                "seat": 0,
+                "action": "bid:2:1"
+              },
+              {
+                "seat": 1,
+                "action": "bid:4:2"
+              },
+              {
+                "seat": 0,
+                "action": "challenge"
+              }
+            ],
+            "last_bid": "bid:4:2",
+            "legal_actions": [],
+            "revealed_dice": [
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                3
+              ]
+            ]
+          },
+          "net_return": 1.0
+        },
+        {
+          "view": {
+            "game": "liars_dice",
+            "seat": 1,
+            "opponent_label": "B",
+            "private_dice": [
+              2,
+              3
+            ],
+            "dice_per_player": 2,
+            "faces": 3,
+            "wild_face": 3,
+            "events": [
+              {
+                "seat": 0,
+                "action": "bid:2:1"
+              },
+              {
+                "seat": 1,
+                "action": "bid:4:2"
+              },
+              {
+                "seat": 0,
+                "action": "challenge"
+              }
+            ],
+            "last_bid": "bid:4:2",
+            "legal_actions": [],
+            "revealed_dice": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                3
+              ]
+            ]
+          },
+          "net_return": -1.0
+        }
+      ]
+    },
+    {
+      "game": "liars_dice",
+      "opponent": "low_bluff",
+      "sequence": 1,
+      "seat": 0,
+      "checkpoint": 5,
+      "records": [
+        {
+          "view": {
+            "game": "liars_dice",
+            "seat": 0,
+            "opponent_label": "B",
+            "private_dice": [
+              2,
+              2
+            ],
+            "dice_per_player": 2,
+            "faces": 3,
+            "wild_face": 3,
+            "events": [
+              {
+                "seat": 0,
+                "action": "bid:2:3"
+              },
+              {
+                "seat": 1,
+                "action": "bid:3:1"
+              },
+              {
+                "seat": 0,
+                "action": "bid:4:1"
+              },
+              {
+                "seat": 1,
+                "action": "challenge"
+              }
+            ],
+            "last_bid": "bid:4:1",
+            "legal_actions": [],
+            "revealed_dice": [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                3
+              ]
+            ]
+          },
+          "net_return": -1.0
+        },
+        {
+          "view": {
+            "game": "liars_dice",
+            "seat": 0,
+            "opponent_label": "B",
+            "private_dice": [
+              1,
+              3
+            ],
+            "dice_per_player": 2,
+            "faces": 3,
+            "wild_face": 3,
+            "events": [
+              {
+                "seat": 0,
+                "action": "bid:4:1"
+              },
+              {
+                "seat": 1,
+                "action": "bid:4:3"
+              },
+              {
+                "seat": 0,
+                "action": "challenge"
+              }
+            ],
+            "last_bid": "bid:4:3",
+            "legal_actions": [],
+            "revealed_dice": [
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                3
+              ]
+            ]
+          },
+          "net_return": 1.0
+        },
+        {
+          "view": {
+            "game": "liars_dice",
+            "seat": 0,
+            "opponent_label": "B",
+            "private_dice": [
+              1,
+              3
+            ],
+            "dice_per_player": 2,
+            "faces": 3,
+            "wild_face": 3,
+            "events": [
+              {
+                "seat": 0,
+                "action": "bid:2:3"
+              },
+              {
+                "seat": 1,
+                "action": "challenge"
+              }
+            ],
+            "last_bid": "bid:2:3",
+            "legal_actions": [],
+            "revealed_dice": [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                2
+              ]
+            ]
+          },
+          "net_return": -1.0
+        },
+        {
+          "view": {
+            "game": "liars_dice",
+            "seat": 0,
+            "opponent_label": "B",
+            "private_dice": [
+              1,
+              3
+            ],
+            "dice_per_player": 2,
+            "faces": 3,
+            "wild_face": 3,
+            "events": [
+              {
+                "seat": 0,
+                "action": "bid:3:1"
+              },
+              {
+                "seat": 1,
+                "action": "challenge"
+              }
+            ],
+            "last_bid": "bid:3:1",
+            "legal_actions": [],
+            "revealed_dice": [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                3
+              ]
+            ]
+          },
+          "net_return": 1.0
+        },
+        {
+          "view": {
+            "game": "liars_dice",
+            "seat": 0,
+            "opponent_label": "B",
+            "private_dice": [
+              1,
+              2
+            ],
+            "dice_per_player": 2,
+            "faces": 3,
+            "wild_face": 3,
+            "events": [
+              {
+                "seat": 0,
+                "action": "bid:3:3"
+              },
+              {
+                "seat": 1,
+                "action": "challenge"
+              }
+            ],
+            "last_bid": "bid:3:3",
+            "legal_actions": [],
+            "revealed_dice": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          "net_return": -1.0
+        }
+      ]
+    },
+    {
+      "game": "liars_dice",
+      "opponent": "low_bluff",
+      "sequence": 1,
+      "seat": 1,
+      "checkpoint": 5,
+      "records": [
+        {
+          "view": {
+            "game": "liars_dice",
+            "seat": 1,
+            "opponent_label": "B",
+            "private_dice": [
+              3,
+              3
+            ],
+            "dice_per_player": 2,
+            "faces": 3,
+            "wild_face": 3,
+            "events": [
+              {
+                "seat": 0,
+                "action": "bid:4:2"
+              },
+              {
+                "seat": 1,
+                "action": "bid:4:3"
+              },
+              {
+                "seat": 0,
+                "action": "challenge"
+              }
+            ],
+            "last_bid": "bid:4:3",
+            "legal_actions": [],
+            "revealed_dice": [
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                3
+              ]
+            ]
+          },
+          "net_return": -1.0
+        },
+        {
+          "view": {
+            "game": "liars_dice",
+            "seat": 1,
+            "opponent_label": "B",
+            "private_dice": [
+              1,
+              3
+            ],
+            "dice_per_player": 2,
+            "faces": 3,
+            "wild_face": 3,
+            "events": [
+              {
+                "seat": 0,
+                "action": "bid:1:1"
+              },
+              {
+                "seat": 1,
+                "action": "challenge"
+              }
+            ],
+            "last_bid": "bid:1:1",
+            "legal_actions": [],
+            "revealed_dice": [
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                3
+              ]
+            ]
+          },
+          "net_return": -1.0
+        },
+        {
+          "view": {
+            "game": "liars_dice",
+            "seat": 1,
+            "opponent_label": "B",
+            "private_dice": [
+              2,
+              2
+            ],
+            "dice_per_player": 2,
+            "faces": 3,
+            "wild_face": 3,
+            "events": [
+              {
+                "seat": 0,
+                "action": "bid:2:1"
+              },
+              {
+                "seat": 1,
+                "action": "bid:2:3"
+              },
+              {
+                "seat": 0,
+                "action": "bid:3:1"
+              },
+              {
+                "seat": 1,
+                "action": "bid:3:2"
+              },
+              {
+                "seat": 0,
+                "action": "bid:4:1"
+              },
+              {
+                "seat": 1,
+                "action": "challenge"
+              }
+            ],
+            "last_bid": "bid:4:1",
+            "legal_actions": [],
+            "revealed_dice": [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                2
+              ]
+            ]
+          },
+          "net_return": 1.0
+        },
+        {
+          "view": {
+            "game": "liars_dice",
+            "seat": 1,
+            "opponent_label": "B",
+            "private_dice": [
+              2,
+              3
+            ],
+            "dice_per_player": 2,
+            "faces": 3,
+            "wild_face": 3,
+            "events": [
+              {
+                "seat": 0,
+                "action": "bid:4:3"
+              },
+              {
+                "seat": 1,
+                "action": "challenge"
+              }
+            ],
+            "last_bid": "bid:4:3",
+            "legal_actions": [],
+            "revealed_dice": [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                3
+              ]
+            ]
+          },
+          "net_return": 1.0
+        },
+        {
+          "view": {
+            "game": "liars_dice",
+            "seat": 1,
+            "opponent_label": "B",
+            "private_dice": [
+              1,
+              1
+            ],
+            "dice_per_player": 2,
+            "faces": 3,
+            "wild_face": 3,
+            "events": [
+              {
+                "seat": 0,
+                "action": "bid:1:1"
+              },
+              {
+                "seat": 1,
+                "action": "bid:4:1"
+              },
+              {
+                "seat": 0,
+                "action": "challenge"
+              }
+            ],
+            "last_bid": "bid:4:1",
+            "legal_actions": [],
+            "revealed_dice": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          "net_return": -1.0
+        }
+      ]
+    },
+    {
+      "game": "liars_dice",
+      "opponent": "low_bluff",
+      "sequence": 2,
+      "seat": 0,
+      "checkpoint": 5,
+      "records": [
+        {
+          "view": {
+            "game": "liars_dice",
+            "seat": 0,
+            "opponent_label": "B",
+            "private_dice": [
+              1,
+              2
+            ],
+            "dice_per_player": 2,
+            "faces": 3,
+            "wild_face": 3,
+            "events": [
+              {
+                "seat": 0,
+                "action": "bid:4:2"
+              },
+              {
+                "seat": 1,
+                "action": "challenge"
+              }
+            ],
+            "last_bid": "bid:4:2",
+            "legal_actions": [],
+            "revealed_dice": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          "net_return": -1.0
+        },
+        {
+          "view": {
+            "game": "liars_dice",
+            "seat": 0,
+            "opponent_label": "B",
+            "private_dice": [
+              1,
+              2
+            ],
+            "dice_per_player": 2,
+            "faces": 3,
+            "wild_face": 3,
+            "events": [
+              {
+                "seat": 0,
+                "action": "bid:4:2"
+              },
+              {
+                "seat": 1,
+                "action": "bid:4:3"
+              },
+              {
+                "seat": 0,
+                "action": "challenge"
+              }
+            ],
+            "last_bid": "bid:4:3",
+            "legal_actions": [],
+            "revealed_dice": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ]
+            ]
+          },
+          "net_return": 1.0
+        },
+        {
+          "view": {
+            "game": "liars_dice",
+            "seat": 0,
+            "opponent_label": "B",
+            "private_dice": [
+              2,
+              3
+            ],
+            "dice_per_player": 2,
+            "faces": 3,
+            "wild_face": 3,
+            "events": [
+              {
+                "seat": 0,
+                "action": "bid:1:1"
+              },
+              {
+                "seat": 1,
+                "action": "bid:3:1"
+              },
+              {
+                "seat": 0,
+                "action": "bid:4:1"
+              },
+              {
+                "seat": 1,
+                "action": "challenge"
+              }
+            ],
+            "last_bid": "bid:4:1",
+            "legal_actions": [],
+            "revealed_dice": [
+              [
+                2,
+                3
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          "net_return": -1.0
+        },
+        {
+          "view": {
+            "game": "liars_dice",
+            "seat": 0,
+            "opponent_label": "B",
+            "private_dice": [
+              1,
+              2
+            ],
+            "dice_per_player": 2,
+            "faces": 3,
+            "wild_face": 3,
+            "events": [
+              {
+                "seat": 0,
+                "action": "bid:2:2"
+              },
+              {
+                "seat": 1,
+                "action": "bid:3:2"
+              },
+              {
+                "seat": 0,
+                "action": "bid:4:3"
+              },
+              {
+                "seat": 1,
+                "action": "challenge"
+              }
+            ],
+            "last_bid": "bid:4:3",
+            "legal_actions": [],
+            "revealed_dice": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          "net_return": -1.0
+        },
+        {
+          "view": {
+            "game": "liars_dice",
+            "seat": 0,
+            "opponent_label": "B",
+            "private_dice": [
+              1,
+              3
+            ],
+            "dice_per_player": 2,
+            "faces": 3,
+            "wild_face": 3,
+            "events": [
+              {
+                "seat": 0,
+                "action": "bid:1:3"
+              },
+              {
+                "seat": 1,
+                "action": "bid:2:2"
+              },
+              {
+                "seat": 0,
+                "action": "bid:4:1"
+              },
+              {
+                "seat": 1,
+                "action": "challenge"
+              }
+            ],
+            "last_bid": "bid:4:1",
+            "legal_actions": [],
+            "revealed_dice": [
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          "net_return": -1.0
+        }
+      ]
+    },
+    {
+      "game": "liars_dice",
+      "opponent": "low_bluff",
+      "sequence": 2,
+      "seat": 1,
+      "checkpoint": 5,
+      "records": [
+        {
+          "view": {
+            "game": "liars_dice",
+            "seat": 1,
+            "opponent_label": "B",
+            "private_dice": [
+              1,
+              1
+            ],
+            "dice_per_player": 2,
+            "faces": 3,
+            "wild_face": 3,
+            "events": [
+              {
+                "seat": 0,
+                "action": "bid:2:1"
+              },
+              {
+                "seat": 1,
+                "action": "bid:4:1"
+              },
+              {
+                "seat": 0,
+                "action": "challenge"
+              }
+            ],
+            "last_bid": "bid:4:1",
+            "legal_actions": [],
+            "revealed_dice": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          "net_return": -1.0
+        },
+        {
+          "view": {
+            "game": "liars_dice",
+            "seat": 1,
+            "opponent_label": "B",
+            "private_dice": [
+              1,
+              3
+            ],
+            "dice_per_player": 2,
+            "faces": 3,
+            "wild_face": 3,
+            "events": [
+              {
+                "seat": 0,
+                "action": "bid:1:3"
+              },
+              {
+                "seat": 1,
+                "action": "bid:3:2"
+              },
+              {
+                "seat": 0,
+                "action": "challenge"
+              }
+            ],
+            "last_bid": "bid:3:2",
+            "legal_actions": [],
+            "revealed_dice": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ]
+            ]
+          },
+          "net_return": -1.0
+        },
+        {
+          "view": {
+            "game": "liars_dice",
+            "seat": 1,
+            "opponent_label": "B",
+            "private_dice": [
+              1,
+              1
+            ],
+            "dice_per_player": 2,
+            "faces": 3,
+            "wild_face": 3,
+            "events": [
+              {
+                "seat": 0,
+                "action": "bid:3:2"
+              },
+              {
+                "seat": 1,
+                "action": "bid:4:1"
+              },
+              {
+                "seat": 0,
+                "action": "challenge"
+              }
+            ],
+            "last_bid": "bid:4:1",
+            "legal_actions": [],
+            "revealed_dice": [
+              [
+                2,
+                3
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          "net_return": -1.0
+        },
+        {
+          "view": {
+            "game": "liars_dice",
+            "seat": 1,
+            "opponent_label": "B",
+            "private_dice": [
+              1,
+              2
+            ],
+            "dice_per_player": 2,
+            "faces": 3,
+            "wild_face": 3,
+            "events": [
+              {
+                "seat": 0,
+                "action": "bid:3:1"
+              },
+              {
+                "seat": 1,
+                "action": "bid:4:1"
+              },
+              {
+                "seat": 0,
+                "action": "challenge"
+              }
+            ],
+            "last_bid": "bid:4:1",
+            "legal_actions": [],
+            "revealed_dice": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          "net_return": -1.0
+        },
+        {
+          "view": {
+            "game": "liars_dice",
+            "seat": 1,
+            "opponent_label": "B",
+            "private_dice": [
+              1,
+              2
+            ],
+            "dice_per_player": 2,
+            "faces": 3,
+            "wild_face": 3,
+            "events": [
+              {
+                "seat": 0,
+                "action": "bid:1:3"
+              },
+              {
+                "seat": 1,
+                "action": "bid:4:3"
+              },
+              {
+                "seat": 0,
+                "action": "challenge"
+              }
+            ],
+            "last_bid": "bid:4:3",
+            "legal_actions": [],
+            "revealed_dice": [
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          "net_return": -1.0
+        }
+      ]
+    },
+    {
+      "game": "liars_dice",
+      "opponent": "high_bluff",
+      "sequence": 0,
+      "seat": 0,
+      "checkpoint": 5,
+      "records": [
+        {
+          "view": {
+            "game": "liars_dice",
+            "seat": 0,
+            "opponent_label": "B",
+            "private_dice": [
+              1,
+              2
+            ],
+            "dice_per_player": 2,
+            "faces": 3,
+            "wild_face": 3,
+            "events": [
+              {
+                "seat": 0,
+                "action": "bid:4:2"
+              },
+              {
+                "seat": 1,
+                "action": "challenge"
+              }
+            ],
+            "last_bid": "bid:4:2",
+            "legal_actions": [],
+            "revealed_dice": [
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                2
+              ]
+            ]
+          },
+          "net_return": -1.0
+        },
+        {
+          "view": {
+            "game": "liars_dice",
+            "seat": 0,
+            "opponent_label": "B",
+            "private_dice": [
+              1,
+              2
+            ],
+            "dice_per_player": 2,
+            "faces": 3,
+            "wild_face": 3,
+            "events": [
+              {
+                "seat": 0,
+                "action": "bid:1:2"
+              },
+              {
+                "seat": 1,
+                "action": "bid:2:1"
+              },
+              {
+                "seat": 0,
+                "action": "bid:2:3"
+              },
+              {
+                "seat": 1,
+                "action": "bid:4:2"
+              },
+              {
+                "seat": 0,
+                "action": "bid:4:3"
+              },
+              {
+                "seat": 1,
+                "action": "challenge"
+              }
+            ],
+            "last_bid": "bid:4:3",
+            "legal_actions": [],
+            "revealed_dice": [
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                3
+              ]
+            ]
+          },
+          "net_return": -1.0
+        },
+        {
+          "view": {
+            "game": "liars_dice",
+            "seat": 0,
+            "opponent_label": "B",
+            "private_dice": [
+              2,
+              2
+            ],
+            "dice_per_player": 2,
+            "faces": 3,
+            "wild_face": 3,
+            "events": [
+              {
+                "seat": 0,
+                "action": "bid:3:2"
+              },
+              {
+                "seat": 1,
+                "action": "challenge"
+              }
+            ],
+            "last_bid": "bid:3:2",
+            "legal_actions": [],
+            "revealed_dice": [
+              [
+                2,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          "net_return": 1.0
+        },
+        {
+          "view": {
+            "game": "liars_dice",
+            "seat": 0,
+            "opponent_label": "B",
+            "private_dice": [
+              1,
+              2
+            ],
+            "dice_per_player": 2,
+            "faces": 3,
+            "wild_face": 3,
+            "events": [
+              {
+                "seat": 0,
+                "action": "bid:3:2"
+              },
+              {
+                "seat": 1,
+                "action": "bid:4:1"
+              },
+              {
+                "seat": 0,
+                "action": "bid:4:3"
+              },
+              {
+                "seat": 1,
+                "action": "challenge"
+              }
+            ],
+            "last_bid": "bid:4:3",
+            "legal_actions": [],
+            "revealed_dice": [
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                3
+              ]
+            ]
+          },
+          "net_return": -1.0
+        },
+        {
+          "view": {
+            "game": "liars_dice",
+            "seat": 0,
+            "opponent_label": "B",
+            "private_dice": [
+              2,
+              2
+            ],
+            "dice_per_player": 2,
+            "faces": 3,
+            "wild_face": 3,
+            "events": [
+              {
+                "seat": 0,
+                "action": "bid:2:1"
+              },
+              {
+                "seat": 1,
+                "action": "bid:4:3"
+              },
+              {
+                "seat": 0,
+                "action": "challenge"
+              }
+            ],
+            "last_bid": "bid:4:3",
+            "legal_actions": [],
+            "revealed_dice": [
+              [
+                2,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          "net_return": 1.0
+        }
+      ]
+    },
+    {
+      "game": "liars_dice",
+      "opponent": "high_bluff",
+      "sequence": 0,
+      "seat": 1,
+      "checkpoint": 5,
+      "records": [
+        {
+          "view": {
+            "game": "liars_dice",
+            "seat": 1,
+            "opponent_label": "B",
+            "private_dice": [
+              2,
+              2
+            ],
+            "dice_per_player": 2,
+            "faces": 3,
+            "wild_face": 3,
+            "events": [
+              {
+                "seat": 0,
+                "action": "bid:3:1"
+              },
+              {
+                "seat": 1,
+                "action": "bid:4:2"
+              },
+              {
+                "seat": 0,
+                "action": "challenge"
+              }
+            ],
+            "last_bid": "bid:4:2",
+            "legal_actions": [],
+            "revealed_dice": [
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                2
+              ]
+            ]
+          },
+          "net_return": -1.0
+        },
+        {
+          "view": {
+            "game": "liars_dice",
+            "seat": 1,
+            "opponent_label": "B",
+            "private_dice": [
+              2,
+              3
+            ],
+            "dice_per_player": 2,
+            "faces": 3,
+            "wild_face": 3,
+            "events": [
+              {
+                "seat": 0,
+                "action": "bid:1:1"
+              },
+              {
+                "seat": 1,
+                "action": "bid:2:3"
+              },
+              {
+                "seat": 0,
+                "action": "challenge"
+              }
+            ],
+            "last_bid": "bid:2:3",
+            "legal_actions": [],
+            "revealed_dice": [
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                3
+              ]
+            ]
+          },
+          "net_return": -1.0
+        },
+        {
+          "view": {
+            "game": "liars_dice",
+            "seat": 1,
+            "opponent_label": "B",
+            "private_dice": [
+              1,
+              2
+            ],
+            "dice_per_player": 2,
+            "faces": 3,
+            "wild_face": 3,
+            "events": [
+              {
+                "seat": 0,
+                "action": "bid:4:2"
+              },
+              {
+                "seat": 1,
+                "action": "bid:4:3"
+              },
+              {
+                "seat": 0,
+                "action": "challenge"
+              }
+            ],
+            "last_bid": "bid:4:3",
+            "legal_actions": [],
+            "revealed_dice": [
+              [
+                2,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          "net_return": -1.0
+        },
+        {
+          "view": {
+            "game": "liars_dice",
+            "seat": 1,
+            "opponent_label": "B",
+            "private_dice": [
+              2,
+              3
+            ],
+            "dice_per_player": 2,
+            "faces": 3,
+            "wild_face": 3,
+            "events": [
+              {
+                "seat": 0,
+                "action": "bid:2:3"
+              },
+              {
+                "seat": 1,
+                "action": "bid:4:3"
+              },
+              {
+                "seat": 0,
+                "action": "challenge"
+              }
+            ],
+            "last_bid": "bid:4:3",
+            "legal_actions": [],
+            "revealed_dice": [
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                3
+              ]
+            ]
+          },
+          "net_return": -1.0
+        },
+        {
+          "view": {
+            "game": "liars_dice",
+            "seat": 1,
+            "opponent_label": "B",
+            "private_dice": [
+              1,
+              2
+            ],
+            "dice_per_player": 2,
+            "faces": 3,
+            "wild_face": 3,
+            "events": [
+              {
+                "seat": 0,
+                "action": "bid:4:2"
+              },
+              {
+                "seat": 1,
+                "action": "bid:4:3"
+              },
+              {
+                "seat": 0,
+                "action": "challenge"
+              }
+            ],
+            "last_bid": "bid:4:3",
+            "legal_actions": [],
+            "revealed_dice": [
+              [
+                2,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          "net_return": -1.0
+        }
+      ]
+    },
+    {
+      "game": "liars_dice",
+      "opponent": "high_bluff",
+      "sequence": 1,
+      "seat": 0,
+      "checkpoint": 5,
+      "records": [
+        {
+          "view": {
+            "game": "liars_dice",
+            "seat": 0,
+            "opponent_label": "B",
+            "private_dice": [
+              2,
+              3
+            ],
+            "dice_per_player": 2,
+            "faces": 3,
+            "wild_face": 3,
+            "events": [
+              {
+                "seat": 0,
+                "action": "bid:4:3"
+              },
+              {
+                "seat": 1,
+                "action": "challenge"
+              }
+            ],
+            "last_bid": "bid:4:3",
+            "legal_actions": [],
+            "revealed_dice": [
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                2
+              ]
+            ]
+          },
+          "net_return": -1.0
+        },
+        {
+          "view": {
+            "game": "liars_dice",
+            "seat": 0,
+            "opponent_label": "B",
+            "private_dice": [
+              1,
+              2
+            ],
+            "dice_per_player": 2,
+            "faces": 3,
+            "wild_face": 3,
+            "events": [
+              {
+                "seat": 0,
+                "action": "bid:2:3"
+              },
+              {
+                "seat": 1,
+                "action": "bid:3:2"
+              },
+              {
+                "seat": 0,
+                "action": "bid:4:1"
+              },
+              {
+                "seat": 1,
+                "action": "bid:4:2"
+              },
+              {
+                "seat": 0,
+                "action": "challenge"
+              }
+            ],
+            "last_bid": "bid:4:2",
+            "legal_actions": [],
+            "revealed_dice": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ]
+            ]
+          },
+          "net_return": 1.0
+        },
+        {
+          "view": {
+            "game": "liars_dice",
+            "seat": 0,
+            "opponent_label": "B",
+            "private_dice": [
+              3,
+              3
+            ],
+            "dice_per_player": 2,
+            "faces": 3,
+            "wild_face": 3,
+            "events": [
+              {
+                "seat": 0,
+                "action": "bid:4:1"
+              },
+              {
+                "seat": 1,
+                "action": "challenge"
+              }
+            ],
+            "last_bid": "bid:4:1",
+            "legal_actions": [],
+            "revealed_dice": [
+              [
+                3,
+                3
+              ],
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          "net_return": -1.0
+        },
+        {
+          "view": {
+            "game": "liars_dice",
+            "seat": 0,
+            "opponent_label": "B",
+            "private_dice": [
+              3,
+              3
+            ],
+            "dice_per_player": 2,
+            "faces": 3,
+            "wild_face": 3,
+            "events": [
+              {
+                "seat": 0,
+                "action": "bid:4:2"
+              },
+              {
+                "seat": 1,
+                "action": "bid:4:3"
+              },
+              {
+                "seat": 0,
+                "action": "challenge"
+              }
+            ],
+            "last_bid": "bid:4:3",
+            "legal_actions": [],
+            "revealed_dice": [
+              [
+                3,
+                3
+              ],
+              [
+                3,
+                3
+              ]
+            ]
+          },
+          "net_return": -1.0
+        },
+        {
+          "view": {
+            "game": "liars_dice",
+            "seat": 0,
+            "opponent_label": "B",
+            "private_dice": [
+              2,
+              3
+            ],
+            "dice_per_player": 2,
+            "faces": 3,
+            "wild_face": 3,
+            "events": [
+              {
+                "seat": 0,
+                "action": "bid:3:2"
+              },
+              {
+                "seat": 1,
+                "action": "challenge"
+              }
+            ],
+            "last_bid": "bid:3:2",
+            "legal_actions": [],
+            "revealed_dice": [
+              [
+                2,
+                3
+              ],
+              [
+                1,
+                3
+              ]
+            ]
+          },
+          "net_return": 1.0
+        }
+      ]
+    },
+    {
+      "game": "liars_dice",
+      "opponent": "high_bluff",
+      "sequence": 1,
+      "seat": 1,
+      "checkpoint": 5,
+      "records": [
+        {
+          "view": {
+            "game": "liars_dice",
+            "seat": 1,
+            "opponent_label": "B",
+            "private_dice": [
+              2,
+              2
+            ],
+            "dice_per_player": 2,
+            "faces": 3,
+            "wild_face": 3,
+            "events": [
+              {
+                "seat": 0,
+                "action": "bid:4:1"
+              },
+              {
+                "seat": 1,
+                "action": "bid:4:2"
+              },
+              {
+                "seat": 0,
+                "action": "bid:4:3"
+              },
+              {
+                "seat": 1,
+                "action": "challenge"
+              }
+            ],
+            "last_bid": "bid:4:3",
+            "legal_actions": [],
+            "revealed_dice": [
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                2
+              ]
+            ]
+          },
+          "net_return": 1.0
+        },
+        {
+          "view": {
+            "game": "liars_dice",
+            "seat": 1,
+            "opponent_label": "B",
+            "private_dice": [
+              1,
+              3
+            ],
+            "dice_per_player": 2,
+            "faces": 3,
+            "wild_face": 3,
+            "events": [
+              {
+                "seat": 0,
+                "action": "bid:4:1"
+              },
+              {
+                "seat": 1,
+                "action": "bid:4:3"
+              },
+              {
+                "seat": 0,
+                "action": "challenge"
+              }
+            ],
+            "last_bid": "bid:4:3",
+            "legal_actions": [],
+            "revealed_dice": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ]
+            ]
+          },
+          "net_return": -1.0
+        },
+        {
+          "view": {
+            "game": "liars_dice",
+            "seat": 1,
+            "opponent_label": "B",
+            "private_dice": [
+              1,
+              2
+            ],
+            "dice_per_player": 2,
+            "faces": 3,
+            "wild_face": 3,
+            "events": [
+              {
+                "seat": 0,
+                "action": "bid:3:3"
+              },
+              {
+                "seat": 1,
+                "action": "bid:4:1"
+              },
+              {
+                "seat": 0,
+                "action": "challenge"
+              }
+            ],
+            "last_bid": "bid:4:1",
+            "legal_actions": [],
+            "revealed_dice": [
+              [
+                3,
+                3
+              ],
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          "net_return": -1.0
+        },
+        {
+          "view": {
+            "game": "liars_dice",
+            "seat": 1,
+            "opponent_label": "B",
+            "private_dice": [
+              3,
+              3
+            ],
+            "dice_per_player": 2,
+            "faces": 3,
+            "wild_face": 3,
+            "events": [
+              {
+                "seat": 0,
+                "action": "bid:4:1"
+              },
+              {
+                "seat": 1,
+                "action": "challenge"
+              }
+            ],
+            "last_bid": "bid:4:1",
+            "legal_actions": [],
+            "revealed_dice": [
+              [
+                3,
+                3
+              ],
+              [
+                3,
+                3
+              ]
+            ]
+          },
+          "net_return": -1.0
+        },
+        {
+          "view": {
+            "game": "liars_dice",
+            "seat": 1,
+            "opponent_label": "B",
+            "private_dice": [
+              1,
+              3
+            ],
+            "dice_per_player": 2,
+            "faces": 3,
+            "wild_face": 3,
+            "events": [
+              {
+                "seat": 0,
+                "action": "bid:1:1"
+              },
+              {
+                "seat": 1,
+                "action": "bid:4:2"
+              },
+              {
+                "seat": 0,
+                "action": "challenge"
+              }
+            ],
+            "last_bid": "bid:4:2",
+            "legal_actions": [],
+            "revealed_dice": [
+              [
+                2,
+                3
+              ],
+              [
+                1,
+                3
+              ]
+            ]
+          },
+          "net_return": -1.0
+        }
+      ]
+    },
+    {
+      "game": "liars_dice",
+      "opponent": "high_bluff",
+      "sequence": 2,
+      "seat": 0,
+      "checkpoint": 5,
+      "records": [
+        {
+          "view": {
+            "game": "liars_dice",
+            "seat": 0,
+            "opponent_label": "B",
+            "private_dice": [
+              2,
+              3
+            ],
+            "dice_per_player": 2,
+            "faces": 3,
+            "wild_face": 3,
+            "events": [
+              {
+                "seat": 0,
+                "action": "bid:4:2"
+              },
+              {
+                "seat": 1,
+                "action": "challenge"
+              }
+            ],
+            "last_bid": "bid:4:2",
+            "legal_actions": [],
+            "revealed_dice": [
+              [
+                2,
+                3
+              ],
+              [
+                1,
+                3
+              ]
+            ]
+          },
+          "net_return": -1.0
+        },
+        {
+          "view": {
+            "game": "liars_dice",
+            "seat": 0,
+            "opponent_label": "B",
+            "private_dice": [
+              2,
+              3
+            ],
+            "dice_per_player": 2,
+            "faces": 3,
+            "wild_face": 3,
+            "events": [
+              {
+                "seat": 0,
+                "action": "bid:3:2"
+              },
+              {
+                "seat": 1,
+                "action": "bid:4:2"
+              },
+              {
+                "seat": 0,
+                "action": "challenge"
+              }
+            ],
+            "last_bid": "bid:4:2",
+            "legal_actions": [],
+            "revealed_dice": [
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                3
+              ]
+            ]
+          },
+          "net_return": -1.0
+        },
+        {
+          "view": {
+            "game": "liars_dice",
+            "seat": 0,
+            "opponent_label": "B",
+            "private_dice": [
+              2,
+              3
+            ],
+            "dice_per_player": 2,
+            "faces": 3,
+            "wild_face": 3,
+            "events": [
+              {
+                "seat": 0,
+                "action": "bid:3:3"
+              },
+              {
+                "seat": 1,
+                "action": "challenge"
+              }
+            ],
+            "last_bid": "bid:3:3",
+            "legal_actions": [],
+            "revealed_dice": [
+              [
+                2,
+                3
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          "net_return": -1.0
+        },
+        {
+          "view": {
+            "game": "liars_dice",
+            "seat": 0,
+            "opponent_label": "B",
+            "private_dice": [
+              1,
+              2
+            ],
+            "dice_per_player": 2,
+            "faces": 3,
+            "wild_face": 3,
+            "events": [
+              {
+                "seat": 0,
+                "action": "bid:2:1"
+              },
+              {
+                "seat": 1,
+                "action": "challenge"
+              }
+            ],
+            "last_bid": "bid:2:1",
+            "legal_actions": [],
+            "revealed_dice": [
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                3
+              ]
+            ]
+          },
+          "net_return": 1.0
+        },
+        {
+          "view": {
+            "game": "liars_dice",
+            "seat": 0,
+            "opponent_label": "B",
+            "private_dice": [
+              1,
+              1
+            ],
+            "dice_per_player": 2,
+            "faces": 3,
+            "wild_face": 3,
+            "events": [
+              {
+                "seat": 0,
+                "action": "bid:2:1"
+              },
+              {
+                "seat": 1,
+                "action": "bid:3:2"
+              },
+              {
+                "seat": 0,
+                "action": "bid:4:3"
+              },
+              {
+                "seat": 1,
+                "action": "challenge"
+              }
+            ],
+            "last_bid": "bid:4:3",
+            "legal_actions": [],
+            "revealed_dice": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          "net_return": -1.0
+        }
+      ]
+    },
+    {
+      "game": "liars_dice",
+      "opponent": "high_bluff",
+      "sequence": 2,
+      "seat": 1,
+      "checkpoint": 5,
+      "records": [
+        {
+          "view": {
+            "game": "liars_dice",
+            "seat": 1,
+            "opponent_label": "B",
+            "private_dice": [
+              1,
+              3
+            ],
+            "dice_per_player": 2,
+            "faces": 3,
+            "wild_face": 3,
+            "events": [
+              {
+                "seat": 0,
+                "action": "bid:3:2"
+              },
+              {
+                "seat": 1,
+                "action": "bid:4:1"
+              },
+              {
+                "seat": 0,
+                "action": "challenge"
+              }
+            ],
+            "last_bid": "bid:4:1",
+            "legal_actions": [],
+            "revealed_dice": [
+              [
+                2,
+                3
+              ],
+              [
+                1,
+                3
+              ]
+            ]
+          },
+          "net_return": -1.0
+        },
+        {
+          "view": {
+            "game": "liars_dice",
+            "seat": 1,
+            "opponent_label": "B",
+            "private_dice": [
+              2,
+              3
+            ],
+            "dice_per_player": 2,
+            "faces": 3,
+            "wild_face": 3,
+            "events": [
+              {
+                "seat": 0,
+                "action": "bid:4:2"
+              },
+              {
+                "seat": 1,
+                "action": "bid:4:3"
+              },
+              {
+                "seat": 0,
+                "action": "challenge"
+              }
+            ],
+            "last_bid": "bid:4:3",
+            "legal_actions": [],
+            "revealed_dice": [
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                3
+              ]
+            ]
+          },
+          "net_return": -1.0
+        },
+        {
+          "view": {
+            "game": "liars_dice",
+            "seat": 1,
+            "opponent_label": "B",
+            "private_dice": [
+              1,
+              1
+            ],
+            "dice_per_player": 2,
+            "faces": 3,
+            "wild_face": 3,
+            "events": [
+              {
+                "seat": 0,
+                "action": "bid:2:2"
+              },
+              {
+                "seat": 1,
+                "action": "bid:3:1"
+              },
+              {
+                "seat": 0,
+                "action": "challenge"
+              }
+            ],
+            "last_bid": "bid:3:1",
+            "legal_actions": [],
+            "revealed_dice": [
+              [
+                2,
+                3
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          "net_return": 1.0
+        },
+        {
+          "view": {
+            "game": "liars_dice",
+            "seat": 1,
+            "opponent_label": "B",
+            "private_dice": [
+              2,
+              3
+            ],
+            "dice_per_player": 2,
+            "faces": 3,
+            "wild_face": 3,
+            "events": [
+              {
+                "seat": 0,
+                "action": "bid:2:3"
+              },
+              {
+                "seat": 1,
+                "action": "challenge"
+              }
+            ],
+            "last_bid": "bid:2:3",
+            "legal_actions": [],
+            "revealed_dice": [
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                3
+              ]
+            ]
+          },
+          "net_return": 1.0
+        },
+        {
+          "view": {
+            "game": "liars_dice",
+            "seat": 1,
+            "opponent_label": "B",
+            "private_dice": [
+              1,
+              2
+            ],
+            "dice_per_player": 2,
+            "faces": 3,
+            "wild_face": 3,
+            "events": [
+              {
+                "seat": 0,
+                "action": "bid:2:2"
+              },
+              {
+                "seat": 1,
+                "action": "bid:4:1"
+              },
+              {
+                "seat": 0,
+                "action": "bid:4:3"
+              },
+              {
+                "seat": 1,
+                "action": "challenge"
+              }
+            ],
+            "last_bid": "bid:4:3",
+            "legal_actions": [],
+            "revealed_dice": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          "net_return": 1.0
+        }
+      ]
+    }
+  ],
+  "coverage": {
+    "histories": 24,
+    "per_game": {
+      "leduc": {
+        "own_hands": {
+          "\"J\"": 23,
+          "\"K\"": 17,
+          "\"Q\"": 20
+        },
+        "actions": {
+          "bet": 76,
+          "raise": 32,
+          "fold": 35,
+          "check": 68,
+          "call": 41
+        },
+        "showdowns": 25,
+        "games": 60
+      },
+      "liars_dice": {
+        "own_hands": {
+          "[1,1]": 7,
+          "[1,3]": 10,
+          "[1,2]": 17,
+          "[2,3]": 16,
+          "[2,2]": 6,
+          "[3,3]": 4
+        },
+        "actions": {
+          "bid:3:1": 8,
+          "challenge": 60,
+          "bid:3:2": 12,
+          "bid:4:1": 22,
+          "bid:4:2": 19,
+          "bid:2:1": 9,
+          "bid:4:3": 21,
+          "bid:2:3": 9,
+          "bid:1:3": 4,
+          "bid:3:3": 3,
+          "bid:1:1": 5,
+          "bid:2:2": 4,
+          "bid:1:2": 1
+        },
+        "showdowns": 60,
+        "games": 60
+      }
+    },
+    "returns": {
+      "-3.0": 9,
+      "1.0": 26,
+      "-1.0": 52,
+      "5.0": 5,
+      "-5.0": 5,
+      "-7.0": 4,
+      "11.0": 2,
+      "0.0": 5,
+      "-13.0": 1,
+      "-9.0": 5,
+      "3.0": 3,
+      "-11.0": 1,
+      "7.0": 1,
+      "9.0": 1
+    },
+    "note": "No outcome or card-based filtering; collector is frozen, stochastic and memoryless."
+  },
+  "sha256": "8950246e18a82f9df9e20c502494b630cf33fe1e369f820b283d4b544e462ccc"
+}

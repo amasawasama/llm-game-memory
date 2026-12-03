@@ -1,0 +1,17 @@
+{
+  "mode": "shared",
+  "games": ["leduc", "liars_dice"],
+  "models": {
+    "heuristic_program": {"provider": "local", "model": "heuristic"},
+    "adaptive_program": {"provider": "local", "model": "adaptive"}
+  },
+  "opponents": {"cautious": "cautious", "aggressive": "aggressive"},
+  "conditions": ["none", "history"],
+  "collector": "random",
+  "history_lengths": [0, 5, 15],
+  "probe_games": 5,
+  "sequences": 3,
+  "diagnostics": false,
+  "seed": 42,
+  "bootstrap_samples": 500
+}

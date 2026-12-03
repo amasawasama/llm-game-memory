@@ -1,0 +1,11 @@
+{
+  "schema": "gamebench-rules-v1",
+  "hashes": {
+    "leduc": "621d8120ccd998488675a05adc93961fef1c3299b12b81e98d83bf0e6327caa5",
+    "liars_dice": "9842c9cdd7557253459efb68c2296838c389486a28ed335647fc0d2487270445"
+  },
+  "rules": {
+    "leduc": "Leduc-small-v1. Two players, seats 0 and 1. Deck J,J,Q,Q,K,K,\nuniformly shuffled without replacement. Each receives one private card. Each antes 1.\nTwo betting rounds: before and after revealing one public card. Seat 0 starts each round.\nBet/raise increment is 2 in round 0 and 4 in round 1. At most two aggressive actions\n(opening bet counts as one) per round. Legal actions are enumerated by the environment:\ncheck (when owing zero), bet (opening), raise (increase an existing bet),\ncall (match the amount owed), fold (give up when facing a bet).\nTwo checks, or a call that closes the betting, end a round. A fold ends the game.\nAt showdown a pair with the public card beats a non-pair, otherwise K>Q>J.\nEqual hands split the pot. Reward is final net chips including antes and bets.\nBoth private cards are revealed only at showdown. A folded opponent's card remains hidden.\nGames reset chip balances, so no bankruptcy or bankroll carryover. Maximize expected net chips.\nOpponent label is stable within a sequence. Its policy is unknown to you.",
+    "liars_dice": "Liar-dice-small-v1. Two players, seats 0 and 1. Each rolls two independent\nfair dice with faces 1,2,3, privately. Face 3 is wild: a bid on 1 counts 1s and 3s,\na bid on 2 counts 2s and 3s, and a bid on 3 counts only 3s.\nA bid 'bid:q:f' claims at least q dice of face f across all four dice, with wilds counted.\nSeat 0 starts. Bid order is quantity first, then face: raise quantity or, at equal\nquantity, raise face. Quantity is 1..4 and face 1..3. Any bid is allowed initially.\nOn later turns choose a strictly higher legal bid, or 'challenge'. Challenge reveals all dice.\nIf the last bid is true, the challenger loses; otherwise the last bidder loses.\nWinner gets +1, loser -1. One challenge ends this game; no dice-removal match.\nThe next game rolls fresh dice. Maximize expected return. The enumerated actions are legal.\nOpponent label is stable within a sequence. Its policy is unknown to you."
+  }
+}

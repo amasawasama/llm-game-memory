@@ -1,0 +1,30 @@
+{
+  "checks": {
+    "leduc/frozen_cfr": {
+      "decisions": 2134.0,
+      "return_vs_random": 499.0,
+      "weak_attack_opportunities": 710.0,
+      "expected_weak_attacks": 71.2182943378958,
+      "mean_return_vs_random": 0.499,
+      "weak_attack_probability": 0.10030745681393774,
+      "exact_solver_quality": {
+        "best_response_returns": [
+          -0.08136807131727776,
+          0.08982119282191141
+        ],
+        "nash_conv": 0.008453121504633648,
+        "exploitability": 0.004226560752316824
+      },
+      "exact_best_responses_against_policy": {
+        "best_response_returns": [
+          -0.08136807131727776,
+          0.08982119282191141
+        ],
+        "nash_conv": 0.008453121504633648,
+        "exploitability": 0.004226560752316824
+      },
+      "self_play_seat0_value": -0.08543845057045844
+    }
+  },
+  "note": "Legality/stationarity and behavioral separation checks; style policies are intentionally exploitable, not optimal. Dice truth uses an unconditional hidden-dice prior."
+}

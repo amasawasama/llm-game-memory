@@ -1,0 +1,16 @@
+{
+  "mode": "continual",
+  "games": ["leduc", "liars_dice"],
+  "models": {
+    "random_baseline": {"provider": "local", "model": "random"},
+    "adaptive_program": {"provider": "local", "model": "adaptive"}
+  },
+  "opponents": {"cautious": "cautious", "aggressive": "aggressive"},
+  "conditions": ["none", "history"],
+  "sequences": 3,
+  "games_per_sequence": 20,
+  "diagnostics": true,
+  "seed": 42,
+  "curve_window": 5,
+  "bootstrap_samples": 500
+}

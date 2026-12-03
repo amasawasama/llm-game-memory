@@ -1,0 +1,34 @@
+{
+  "mode": "continual",
+  "games": ["leduc"],
+  "models": {
+    "openai_test": {
+      "provider": "openai",
+      "model": "YOUR_OPENAI_MODEL_ID",
+      "api_key_env": "OPENAI_API_KEY",
+      "max_output_tokens": 2048,
+      "options": {"reasoning": {"effort": "medium"}}
+    },
+    "claude_test": {
+      "provider": "anthropic",
+      "model": "YOUR_CLAUDE_MODEL_ID",
+      "api_key_env": "ANTHROPIC_API_KEY",
+      "max_output_tokens": 2048,
+      "options": {}
+    },
+    "gemini_test": {
+      "provider": "gemini",
+      "model": "YOUR_GEMINI_MODEL_ID",
+      "api_key_env": "GEMINI_API_KEY",
+      "max_output_tokens": 2048,
+      "options": {}
+    }
+  },
+  "opponents": {"balanced": "balanced"},
+  "conditions": ["none", "history"],
+  "sequences": 1,
+  "games_per_sequence": 2,
+  "diagnostics": false,
+  "max_api_calls": 100,
+  "seed": 42
+}

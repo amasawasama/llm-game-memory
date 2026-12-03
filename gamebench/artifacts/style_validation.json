@@ -1,0 +1,55 @@
+{
+  "checks": {
+    "leduc/low_bluff": {
+      "decisions": 1998.0,
+      "return_vs_random": 1068.0,
+      "weak_attack_opportunities": 672.0,
+      "expected_weak_attacks": 67.20000000000046,
+      "mean_return_vs_random": 1.068,
+      "weak_attack_probability": 0.10000000000000069,
+      "exact_best_responses_against_policy": {
+        "best_response_returns": [
+          0.9235533333333334,
+          1.0646958333333334
+        ],
+        "nash_conv": 1.9882491666666668,
+        "exploitability": 0.9941245833333334
+      },
+      "self_play_seat0_value": -0.2662527293333334
+    },
+    "leduc/high_bluff": {
+      "decisions": 1978.0,
+      "return_vs_random": 1113.0,
+      "weak_attack_opportunities": 599.0,
+      "expected_weak_attacks": 359.4000000000022,
+      "mean_return_vs_random": 1.113,
+      "weak_attack_probability": 0.6000000000000036,
+      "exact_best_responses_against_policy": {
+        "best_response_returns": [
+          1.7351433333333335,
+          1.7764773333333332
+        ],
+        "nash_conv": 3.5116206666666665,
+        "exploitability": 1.7558103333333333
+      },
+      "self_play_seat0_value": -0.6073940693333333
+    },
+    "liars_dice/low_bluff": {
+      "decisions": 1733.0,
+      "bid_opportunities": 1535.0,
+      "expected_bid_truth": 783.7592835435893,
+      "return_vs_random": 544.0,
+      "mean_return_vs_random": 0.544,
+      "mean_uniform_prior_bid_truth": 0.5105923671293742
+    },
+    "liars_dice/high_bluff": {
+      "decisions": 1555.0,
+      "bid_opportunities": 1334.0,
+      "expected_bid_truth": 363.91611728452034,
+      "return_vs_random": 320.0,
+      "mean_return_vs_random": 0.32,
+      "mean_uniform_prior_bid_truth": 0.2728006876195805
+    }
+  },
+  "note": "Legality/stationarity and behavioral separation checks; style policies are intentionally exploitable, not optimal. Dice truth uses an unconditional hidden-dice prior."
+}
