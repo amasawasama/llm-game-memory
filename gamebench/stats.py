@@ -24,9 +24,12 @@ def normalized_usage(u: dict) -> dict:
         )
         or 0
     )
+    details = u.get("output_tokens_details", u.get("completion_tokens_details", {}))
+    # OpenAI reports reasoning_tokens, Anthropic thinking_tokens, Gemini thoughtsTokenCount.
     thinking = (
-        u.get("output_tokens_details", u.get("completion_tokens_details", {})).get(
-            "reasoning_tokens", u.get("thoughtsTokenCount", 0)
+        details.get(
+            "reasoning_tokens",
+            details.get("thinking_tokens", u.get("thoughtsTokenCount", 0)),
         )
         or 0
     )
@@ -135,6 +138,7 @@ def summarize(directory: str | Path):
             "win_rate": mean([r["win"] for r in members]),
             "tie_rate": mean([r["tie"] for r in members]),
             "invalid_action_rate": mean([r["status"] != "ok" for r in members]),
+            "extracted_replies": sum(r.get("extracted_replies", 0) for r in members),
             "brier_on_visited_states": mean([d["brier"] for d in usable]),
             "diagnostic_predictions": len(usable),
             "invalid_diagnostics": len(diagnostics) - len(usable),
