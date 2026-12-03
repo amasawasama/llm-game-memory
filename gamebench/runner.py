@@ -20,7 +20,8 @@ from .games import make_game
 from .models import make_model
 from .models.http import DEFAULTS
 from .opponents import distribution
-from .prompts import SYSTEM, make_payload, parse_action, parse_object
+from .prompts import SYSTEM, make_payload
+from .replies import parse_action, single_object
 
 
 class CallLimit(RuntimeError):
@@ -152,6 +153,7 @@ class Runner:
         seat = meta["seat"]
         diagnostics = []
         focal_steps = 0
+        extracted = 0
         step = 0
         invalid = None
         usage = {
@@ -211,10 +213,12 @@ class Runner:
                         )
                 focal_steps += 1
                 try:
-                    action = parse_action(reply.text, game.legal_actions())
+                    action, strict = parse_action(reply.text, game.legal_actions())
                 except (ValueError, TypeError):
                     invalid = "invalid_action"
                     break
+                # Accepted, but the reply carried text around its single JSON object.
+                extracted += not strict
                 target = game.diagnostic(seat)
                 if self.c["diagnostics"] and target is not None and not collector:
                     question, truth = target
@@ -232,7 +236,7 @@ class Runner:
                         "target": int(truth),
                     }
                     try:
-                        value = parse_object(d_reply.text)["event_probability"]
+                        value = single_object(d_reply.text)[0]["event_probability"]
                         if (
                             isinstance(value, bool)
                             or not isinstance(value, (int, float))
@@ -271,6 +275,7 @@ class Runner:
             "win": float(reward > 0),
             "tie": float(reward == 0),
             "decisions": focal_steps,
+            "extracted_replies": extracted,
             "generation_calls": generations,
             "transport_attempts": attempts,
             "latency_s": latency,

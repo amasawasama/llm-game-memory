@@ -289,7 +289,7 @@ LLM 内部推理，返回一个动作 JSON
 {"action_id": "call"}
 ```
 
-只解析动作，不从长篇文字中猜动作；不要求公开长篇推理过程。`prompts.py` 是所有模型共用的提示入口。
+只解析动作，不从长篇文字中猜动作；不要求公开长篇推理过程。回复若在 JSON 之外带有文字，只有当其中**恰好包含一个** JSON 对象时才采用该对象（周围文字一律忽略），并在 `games.jsonl`／`summary.csv` 的 `extracted_replies` 中计数；没有或多于一个 JSON 对象仍判非法。`prompts.py` 是所有模型共用的提示入口。
 
 ## 5. 实验一：自己的全历史 vs 无跨局历史
 
@@ -401,7 +401,7 @@ python3 -m gamebench run --config gamebench/configs/pilot_shared.json --out game
 | 情况 | 处理 |
 | --- | --- |
 | 正常终局 | Leduc 记净筹码；骰子记 ±1 |
-| JSON 无法解析或动作不在 legal_actions | 记录 `invalid_action`，Leduc −13，骰子 −1，不随机兜底 |
+| 回复中没有或多于一个 JSON 对象，或动作不在 legal_actions | 记录 `invalid_action`，Leduc −13，骰子 −1，不随机兜底 |
 | 输出因 token 上限截断 | 记录运行失败并停止，不当作非法动作扣分；另开新运行校准输出预算 |
 | API 网络／认证错误 | 保留错误和部分结果，不伪造一局收益 |
 | 调用／token／估算美元预算不足 | 请求前停止，保留部分结果 |
