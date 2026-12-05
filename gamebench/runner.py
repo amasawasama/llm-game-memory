@@ -15,7 +15,15 @@ import random
 
 from . import __version__
 from .common import Reply, encode, seed_for, weighted_choice
-from .storage import atomic_json, fingerprint, read_rows, rule_versions, load_bank
+from .storage import (
+    atomic_json,
+    fingerprint,
+    read_rows,
+    rule_versions,
+    load_bank,
+    engine_fingerprint,
+)
+from .protocol import game_seed, initial_state_id, trajectory
 from .games import make_game
 from .models import make_model
 from .models.http import DEFAULTS
@@ -46,6 +54,9 @@ class Runner:
         self.clients = {name: make_model(m) for name, m in config["models"].items()}
         self.collector = make_model({"provider": "local", "model": config["collector"]})
         self.handles: dict = {}
+        self.archives = {}
+        self.shared_bank = None
+        self.reused_games = 0
 
     def write(self, stream: str, obj: dict):
         if stream == "histories":
@@ -149,7 +160,15 @@ class Runner:
     ) -> dict:
         if not collector and meta["case_id"] in self.completed:
             return deepcopy(self.completed[meta["case_id"]]["player_replay"])
+        if not collector and self.archives:
+            schedule = self.c["schedules"][meta["schedule"]]
+            if (
+                schedule["before"] == schedule["after"]
+                or meta["index"] < schedule["at"]
+            ):
+                return self.reuse_game(meta, memory)
         game = make_game(game_name, meta["game_seed"])
+        start_id = initial_state_id(game)
         seat = meta["seat"]
         diagnostics = []
         focal_steps = 0
@@ -264,6 +283,10 @@ class Runner:
         else:
             reward = game.returns()[seat]
             replay = game.replay(seat)
+        if self.c.get("design_version") == "v2":
+            replay = trajectory(
+                game_name, meta["game_seed"], seat, game.events, invalid or "ok"
+            )
         if collector:
             if invalid:
                 raise RuntimeError("Local collector returned an illegal action")
@@ -284,6 +307,8 @@ class Runner:
             "history_hash": hashlib.sha256(encode(memory).encode()).hexdigest(),
             "diagnostics": diagnostics,
             "player_replay": replay,
+            "initial_state_id": start_id,
+            "reused": False,
         }
         self.write(
             "audit",
@@ -325,24 +350,29 @@ class Runner:
             "phase": phase,
         }
         # Excludes model, memory condition and seat: identical physical deals, mirrored roles.
-        # Opponent identity is excluded in switch mode to couple stationary/switch schedules.
-        game_seed = seed_for(
-            self.c["seed"],
-            domain,
-            game,
-            sequence,
-            index,
-            opponent if self.c["mode"] != "switch" else "switch",
-        )
+        # V1 couples switch schedules only; V2 also couples styles and crosses probes over histories.
+        chance_seed = game_seed(self.c, game, sequence, index, opponent, domain)
         return {
             **pair,
             "model": model,
             "condition": condition,
             "mode": self.c["mode"],
             "active_opponent": active_opponent or opponent,
-            "game_seed": game_seed,
+            "game_seed": chance_seed,
+            "test_id": fingerprint([game, chance_seed, seat]),
             "case_id": hashlib.sha256(
-                encode({**pair, "model": model, "condition": condition}).encode()
+                encode(
+                    {
+                        **pair,
+                        "model": model,
+                        "condition": condition,
+                        **(
+                            {"design_version": "v2"}
+                            if self.c.get("design_version") == "v2"
+                            else {}
+                        ),
+                    }
+                ).encode()
             ).hexdigest()[:24],
         }
 
@@ -407,7 +437,11 @@ class Runner:
 
     def shared(self):
         c = self.c
-        bank = load_bank(c["history_bank"], c) if c.get("history_bank") else None
+        bank = (
+            self.shared_bank
+            if self.shared_bank is not None
+            else (load_bank(c["history_bank"], c) if c.get("history_bank") else None)
+        )
         collector_spec = {"provider": "local", "model": c["collector"]}
         for game in c["games"]:
             for opponent, policy in c["opponents"].items():
@@ -472,6 +506,10 @@ class Runner:
                                             checkpoint=n,
                                             domain="probe",
                                         )
+                                        if c.get("design_version") == "v2":
+                                            meta["history_id"] = fingerprint(
+                                                [game, opponent, seq, seat, n]
+                                            )
                                         # Never append any probe outcome, including earlier probes.
                                         allowed = (
                                             []
@@ -487,9 +525,55 @@ class Runner:
                                             meta,
                                         )
 
+    def reuse_game(self, meta, memory):
+        archive = self.archives[meta["model"]]
+        source = archive.get(
+            meta["game"],
+            meta["model"],
+            meta["opponent"],
+            meta["sequence"],
+            meta["seat"],
+            meta["condition"],
+            meta["index"],
+        )
+        if source["game_seed"] != meta["game_seed"] or source[
+            "history_hash"
+        ] != fingerprint(memory):
+            raise ValueError(
+                "Source prefix seed/history mismatch; reuse would change the intervention"
+            )
+        row = {**source, **meta, "reused": True, "source": archive.reference(source)}
+        resources = (
+            "generation_calls",
+            "transport_attempts",
+            "latency_s",
+            "input_tokens",
+            "output_tokens",
+            "reasoning_tokens",
+            "cached_input_tokens",
+            "total_tokens",
+        )
+        row["source_resources"] = {key: source.get(key, 0) for key in resources}
+        for key in resources:
+            row[key] = 0
+        audit = deepcopy(archive.audits[source["case_id"]])
+        audit.update(case_id=meta["case_id"], source=row["source"])
+        self.write("audit", audit)
+        self.write("games", row)
+        self.count += 1
+        self.reused_games += 1
+        return deepcopy(row["player_replay"])
+
     def run(self):
         import fcntl
 
+        # Validate datasets/reuse before credentials, directories or paid requests.
+        if self.c.get("history_bank"):
+            self.shared_bank = load_bank(self.c["history_bank"], self.c)
+        if self.c.get("reuse_from"):
+            from .datasets import switch_archives
+
+            self.archives = switch_archives(self.c)
         # Fail before creating an output directory if credentials are missing.
         for spec in self.c["models"].values():
             if spec["provider"] != "local":
@@ -515,13 +599,25 @@ class Runner:
                 digest.update(Path(opponent["path"]).read_bytes())
         if self.c.get("history_bank"):
             digest.update(Path(self.c["history_bank"]).read_bytes())
+        for archive in self.archives.values():
+            digest.update(archive.digest.encode())
         for p in sorted(Path(__file__).parent.rglob("*.py")):
+            if "runs" in p.relative_to(Path(__file__).parent).parts:
+                continue
             digest.update(p.relative_to(Path(__file__).parent).as_posix().encode())
             digest.update(p.read_bytes())
         manifest = {
-            "schema": "gamebench-v1",
+            "schema": "gamebench-v2"
+            if self.c.get("design_version") == "v2"
+            else "gamebench-v1",
             "version": __version__,
             "source_sha256": digest.hexdigest(),
+            "engine_sha256": engine_fingerprint(),
+            "dataset_sha256": (
+                hashlib.sha256(Path(self.c["history_bank"]).read_bytes()).hexdigest()
+                if self.c.get("history_bank")
+                else None
+            ),
             "started_at": datetime.now(timezone.utc).isoformat(),
             "config": self.c,
             "status": "running",
@@ -550,6 +646,9 @@ class Runner:
                         for r in read_rows(self.directory / "games.jsonl", repair=True)
                     }
                     self.count = len(self.completed)
+                    self.reused_games = sum(
+                        bool(r.get("reused")) for r in self.completed.values()
+                    )
                     self.history_keys = {
                         tuple(
                             row[k]
@@ -629,6 +728,8 @@ class Runner:
                 reported_or_reserved_tokens=self.total_tokens,
                 estimated_or_reserved_usd=self.estimated_usd,
                 completed_games=self.count,
+                reused_games=self.reused_games,
+                new_games=self.count - self.reused_games,
                 finished_at=datetime.now(timezone.utc).isoformat(),
             )
             atomic_json(manifest_path, manifest)

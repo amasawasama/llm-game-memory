@@ -65,9 +65,14 @@ def validate(raw: dict) -> dict:
         "history_bank",
         "max_total_tokens",
         "max_estimated_usd",
+        "design_version",
+        "reuse_from",
     }
     if set(c) - allowed:
         raise ValueError(f"Unknown config keys: {sorted(set(c) - allowed)}")
+    c.setdefault("design_version", "v1")
+    if c["design_version"] not in ("v1", "v2"):
+        raise ValueError("design_version must be v1/v2")
     c.setdefault("mode", "continual")
     if c["mode"] not in ("continual", "shared", "switch"):
         raise ValueError("mode must be continual, shared, or switch")
@@ -280,6 +285,52 @@ def validate(raw: dict) -> dict:
             ):
                 raise ValueError(f"Invalid schedule {label}")
             integer(s["at"], "switch point", hi=c["games_per_sequence"] - 1)
+    if "reuse_from" in c and (c["design_version"] != "v2" or c["mode"] != "switch"):
+        raise ValueError("reuse_from requires V2 switch mode")
+    if c["design_version"] == "v2":
+        if c["memory_games"] is not None or c["diagnostics"]:
+            raise ValueError("V2 uses full replay and no prediction diagnostics")
+        if c["mode"] == "shared" and (
+            c["conditions"] != ["history"]
+            or c["history_lengths"] != [5]
+            or not c.get("history_bank")
+        ):
+            raise ValueError(
+                "V2 shared requires history-only, five-game histories and an imported bank path"
+            )
+        if c["mode"] == "switch":
+            if not isinstance(c.get("reuse_from"), dict) or set(c["reuse_from"]) != set(
+                c["models"]
+            ):
+                raise ValueError(
+                    "V2 switch needs reuse_from mapping every model to its Experiment-1 run"
+                )
+            if any(
+                not isinstance(path, str) or not path
+                for path in c["reuse_from"].values()
+            ):
+                raise ValueError(
+                    "reuse_from values must be nonempty source directory paths"
+                )
+            if set(c["conditions"]) != {"none", "history"}:
+                raise ValueError(
+                    "V2 switch uses none/history; reset is a separate future condition"
+                )
+            pairs = {(s["before"], s["after"]) for s in c["schedules"].values()}
+            if (
+                pairs != {(a, b) for a in c["opponents"] for b in c["opponents"]}
+                or len(c["opponents"]) != 2
+                or len(pairs) != len(c["schedules"])
+            ):
+                raise ValueError(
+                    "V2 switch requires exactly two styles and four unique schedules"
+                )
+            if c["games_per_sequence"] % 2 or any(
+                s["at"] != c["games_per_sequence"] // 2 for s in c["schedules"].values()
+            ):
+                raise ValueError(
+                    "V2 switch splits its horizon into equal before/after halves"
+                )
     return c
 
 
@@ -312,11 +363,24 @@ def plan(c: dict) -> dict:
             * c["games_per_sequence"]
         )
         collectors = 0
+    reused = 0
+    if c.get("design_version") == "v2" and c["mode"] == "shared":
+        collectors = 0
+    if c.get("design_version") == "v2" and c["mode"] == "switch":
+        reusable_per_schedule = sum(
+            c["games_per_sequence"] if s["before"] == s["after"] else s["at"]
+            for s in c["schedules"].values()
+        )
+        reused = base * len(c["conditions"]) * reusable_per_schedule
+    logical = tests
+    tests -= reused
     # Both variants have at most 13 actions total; 13 is a conservative focal-call cap.
     return {
         "mode": c["mode"],
         "evaluation_games": tests,
         "collector_games": collectors,
+        "logical_game_records": logical,
+        "reused_game_records": reused,
         "upper_bound_generation_calls": tests * 13 * (2 if c["diagnostics"] else 1),
         "max_external_generation_calls": c["max_api_calls"],
         "seats": [0, 1],

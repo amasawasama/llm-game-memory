@@ -1,3 +1,5 @@
+> V1 historical protocol. Current V2 design: docs/DESIGN_V2.md at repository root. Do not splice V1 runs into V2.
+
 # Frozen pilot protocol
 
 This pilot measures performance changes attributable to access to legal prior-game replay. It does not update model weights, request reflection, summarize/retrieve history, or expose opponent policy parameters. Successful adaptation is evidence about this task, not a pure, prior-knowledge-free measure of general reasoning.

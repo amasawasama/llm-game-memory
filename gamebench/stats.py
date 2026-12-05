@@ -122,6 +122,15 @@ def summarize(directory: str | Path):
         expected = expected_cluster_size(c, base)
         values = [mean(v) for v in clusters.values() if len(v) == expected]
         lo, hi = interval(values, c["bootstrap_samples"], seed_for("ci", key))
+        ci_method = "sequence bootstrap; mirrored seats paired"
+        if c.get("design_version") == "v2" and c["mode"] == "shared":
+            from .crossed import crossed_interval
+
+            estimate, lo, hi, complete_histories = crossed_interval(members, c)
+            values = [estimate] if estimate is not None else []
+            ci_method = (
+                "exploratory crossed history/probe bootstrap; mirrored seats paired"
+            )
         diagnostics = [d for r in members for d in r["diagnostics"]]
         usable = [d for d in diagnostics if d["status"] == "ok"]
         summary = {
@@ -131,7 +140,14 @@ def summarize(directory: str | Path):
             "incomplete_sequences_excluded_from_return_ci": sum(
                 len(v) != expected for v in clusters.values()
             ),
-            "independent_sequences": len(values),
+            "independent_sequences": (
+                complete_histories
+                if c.get("design_version") == "v2" and c["mode"] == "shared"
+                else len(values)
+            ),
+            "ci_method": ci_method,
+            "new_games": sum(not r.get("reused", False) for r in members),
+            "reused_games": sum(bool(r.get("reused")) for r in members),
             "mean_return": mean(values),
             "ci95_low": lo,
             "ci95_high": hi,
@@ -149,8 +165,13 @@ def summarize(directory: str | Path):
             "total_tokens": sum(r["total_tokens"] for r in members),
             "latency_s": sum(r["latency_s"] for r in members),
             "caution": "exploratory: fewer than 10 independent sequences"
-            if len(values) < 10
-            else "bootstrap over sequences",
+            if (
+                complete_histories
+                if c.get("design_version") == "v2" and c["mode"] == "shared"
+                else len(values)
+            )
+            < 10
+            else ci_method,
         }
         summaries.append(summary)
         for start in range(0, max(r["index"] for r in members) + 1, c["curve_window"]):
@@ -278,12 +299,27 @@ def summarize(directory: str | Path):
                         "cumulative_signed_gap_per_sequence": cumulative_loss
                         if reference
                         else None,
-                        "exploratory_recovery_after_games": recovery,
-                        "note": "Recovery: two consecutive pooled windows within tolerance of stationary-after reference; descriptive, not a detection claim",
+                        "exploratory_recovery_after_games": recovery
+                        if c.get("design_version") != "v2"
+                        else None,
+                        "note": (
+                            "V2: descriptive gaps only; use switch_windows.csv first5/last5/post_all; no recovery-time claim"
+                            if c.get("design_version") == "v2"
+                            else "Recovery: two consecutive pooled windows within tolerance of stationary-after reference; descriptive, not a detection claim"
+                        ),
                     }
                 )
     write_csv(directory / "summary.csv", summaries)
     write_csv(directory / "paired_gains.csv", paired)
     write_csv(directory / "curves.csv", curves)
     write_csv(directory / "adaptation.csv", adaptation)
+    if c.get("design_version") == "v2":
+        from .coverage import inventory
+        from .crossed import model_comparisons, switch_windows
+
+        write_csv(directory / "case_inventory.csv", inventory(rows, c))
+        if c["mode"] == "shared":
+            write_csv(directory / "model_comparisons.csv", model_comparisons(rows, c))
+        if c["mode"] == "switch":
+            write_csv(directory / "switch_windows.csv", switch_windows(rows, c))
     return summaries

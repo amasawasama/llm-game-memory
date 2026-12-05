@@ -1,3 +1,5 @@
+> V1 historical protocol. Current V2 design: docs/DESIGN_V2.md at repository root. Do not splice V1 runs into V2.
+
 # 三家高能力模型：先做每模型 8 局的小测试
 
 这些文件已经生成，不需要再执行 prepare。生成日期：2026-12-03。仅做了离线校验，**尚未发送付费请求，尚未验证实际 API 账户的对应模型权限**。

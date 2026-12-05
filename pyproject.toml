@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "llm-game-memory"
-version = "0.1.0"
+version = "0.2.0"
 description = "Controlled 1v1 game experiments for LLM cross-game memory"
 readme = "README.md"
 requires-python = ">=3.11"
@@ -17,4 +17,4 @@ gamebench = "gamebench.__main__:main"
 include = ["gamebench*"]
 
 [tool.setuptools.package-data]
-gamebench = ["configs/*.json", "artifacts/*.json", "run_configs/**/*.json", "run_configs/**/*.md", "*.md", ".env.example"]
+gamebench = ["configs/*.json", "configs/**/*.json", "artifacts/*.json", "run_configs/**/*.json", "run_configs/**/*.md", "*.md", ".env.example"]

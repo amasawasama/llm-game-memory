@@ -1,0 +1,23 @@
+{
+  "schema": "history-source-plan-v2",
+  "histories": [
+    {
+      "id": "H1",
+      "run": "gamebench/runs/v2_fixture_continual",
+      "model": "heuristic",
+      "sequence": 0
+    },
+    {
+      "id": "H2",
+      "run": "gamebench/runs/v2_fixture_continual",
+      "model": "random",
+      "sequence": 1
+    },
+    {
+      "id": "H3",
+      "run": "gamebench/runs/v2_fixture_continual",
+      "model": "adaptive",
+      "sequence": 2
+    }
+  ]
+}

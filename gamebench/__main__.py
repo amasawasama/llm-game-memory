@@ -52,6 +52,19 @@ def main(argv=None):
     )
     bank.add_argument("--config", required=True)
     bank.add_argument("--out", required=True)
+    imported = sub.add_parser(
+        "histories-from-runs",
+        help="Freeze preregistered Experiment-1 trajectories; no API calls",
+    )
+    imported.add_argument("--config", required=True)
+    imported.add_argument("--sources", required=True)
+    imported.add_argument("--out", required=True)
+    imported.add_argument("--allow-local-fixtures", action="store_true")
+    compared = sub.add_parser(
+        "compare", help="Paired comparison of complete V2 shared runs"
+    )
+    compared.add_argument("--runs", nargs="+", required=True)
+    compared.add_argument("--out", required=True)
     opponents = sub.add_parser("check-opponents")
     opponents.add_argument("--config", required=True)
     opponents.add_argument("--out", required=True)
@@ -82,6 +95,20 @@ def main(argv=None):
             print(
                 "Created configs only. No API request was sent. Read gamebench/QUICKSTART.md."
             )
+        elif args.command == "histories-from-runs":
+            from .datasets import import_histories
+
+            result = import_histories(
+                load(args.config),
+                args.sources,
+                args.out,
+                allow_local_fixtures=args.allow_local_fixtures,
+            )
+            print(json.dumps(result["coverage"], indent=2))
+        elif args.command == "compare":
+            from .crossed import compare_runs
+
+            print(json.dumps(compare_runs(args.runs, args.out), indent=2))
         elif args.command == "train-cfr":
             from .cfr import train as train_policy
             from .storage import atomic_json
@@ -121,7 +148,9 @@ def main(argv=None):
             if not args.dry_run:
                 manifest = Runner(config, args.out, resume=args.resume).run()
                 print(
-                    f"Completed {manifest['completed_games']} games in {Path(args.out).resolve()}"
+                    f"Completed {manifest['completed_games']} game records "
+                    f"(new {manifest.get('new_games', manifest['completed_games'])}, reused {manifest.get('reused_games', 0)}) "
+                    f"in {Path(args.out).resolve()}"
                 )
     except (ValueError, OSError, RuntimeError) as error:
         print(f"Error: {error}", file=sys.stderr)

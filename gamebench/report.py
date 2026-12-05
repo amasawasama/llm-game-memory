@@ -8,7 +8,14 @@ from pathlib import Path
 def report(directory):
     directory = Path(directory)
     sections = []
-    for name in ("summary", "paired_gains", "curves", "adaptation"):
+    for name in (
+        "summary",
+        "paired_gains",
+        "curves",
+        "adaptation",
+        "model_comparisons",
+        "switch_windows",
+    ):
         path = directory / f"{name}.csv"
         if not path.exists() or not path.stat().st_size:
             continue

@@ -50,6 +50,18 @@ def atomic_json(path, value):
     temporary.replace(path)
 
 
+def engine_fingerprint():
+    """Strict source compatibility check for reuse/import, independent of run assets."""
+    root = Path(__file__).parent
+    return fingerprint(
+        [
+            (p.relative_to(root).as_posix(), p.read_text())
+            for p in sorted(root.rglob("*.py"))
+            if "runs" not in p.relative_to(root).parts
+        ]
+    )
+
+
 def bank_signature(config):
     keys = (
         "games",
@@ -60,6 +72,16 @@ def bank_signature(config):
         "history_lengths",
         "memory_games",
     )
+    if config.get("design_version", "v1") == "v2":
+        return fingerprint(
+            {
+                "schema": "trajectory-bank-v2",
+                "rules": rule_versions(),
+                "engine": engine_fingerprint(),
+                "config": {k: config[k] for k in keys if k != "collector"},
+                "design_version": "v2",
+            }
+        )
     return fingerprint(
         {
             "config": {k: config[k] for k in keys},
@@ -90,6 +112,32 @@ def load_bank(path, config):
     digest = body.pop("sha256")
     if fingerprint(body) != digest or body["signature"] != bank_signature(config):
         raise ValueError("History bank content or experiment settings do not match")
+    if config.get("design_version") == "v2":
+        if body.get("schema") != "trajectory-bank-v2":
+            raise ValueError(
+                "V2 shared experiments require an imported trajectory bank"
+            )
+        if (
+            any(m["provider"] != "local" for m in config["models"].values())
+            and body.get("source_kind") != "llm"
+        ):
+            raise ValueError("Local fixture bank cannot be used to evaluate API models")
+        expected = {
+            (g, o, seq, seat, n)
+            for g in config["games"]
+            for o in config["opponents"]
+            for seq in range(config["sequences"])
+            for seat in (0, 1)
+            for n in config["history_lengths"]
+        }
+        actual = [
+            (r["game"], r["opponent"], r["sequence"], r["seat"], r["checkpoint"])
+            for r in body["records"]
+        ]
+        if len(set(actual)) != len(actual) or set(actual) != expected:
+            raise ValueError("Trajectory bank has duplicate/missing history cells")
+        if any(len(r["records"]) != r["checkpoint"] for r in body["records"]):
+            raise ValueError("Trajectory bank history length mismatch")
     return {
         (r["game"], r["opponent"], r["sequence"], r["seat"], r["checkpoint"]): r[
             "records"
@@ -102,6 +150,10 @@ def generate_bank(config, output):
     """Unfiltered independent collector games, with no tested-model API calls."""
     from .runner import Runner
 
+    if config.get("design_version") == "v2":
+        raise ValueError(
+            "Use histories-from-runs for V2; no fallback program histories"
+        )
     runner = Runner(config, Path(output).parent)
     records = []
     spec = {"provider": "local", "model": config["collector"]}
